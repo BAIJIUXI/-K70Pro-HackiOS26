@@ -1,0 +1,14 @@
+{
+  "name": "K70Pro-HackiOS26",
+  "device": "Redmi K70 Pro",
+  "codename": "manet",
+  "soc": "Qualcomm SM8650 / Snapdragon 8 Gen 3",
+  "architecture": "aarch64",
+  "target_os": "iOS 26",
+  "boot_strategy": "reversible-temporary-boot-first",
+  "status": "research-scaffold",
+  "verified_boot": false,
+  "contains_kernel": false,
+  "contains_system_image": false,
+  "contains_proprietary_firmware": false
+}\n

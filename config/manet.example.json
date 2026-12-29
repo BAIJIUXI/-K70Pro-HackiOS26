@@ -1,0 +1,20 @@
+{
+  "device": {
+    "marketing_name": "Redmi K70 Pro",
+    "codename": "manet",
+    "soc": "SM8650",
+    "architecture": "aarch64"
+  },
+  "boot": {
+    "mode": "temporary",
+    "persistent_partition_writes": false,
+    "loader_path": null,
+    "kernel_path": null,
+    "system_root": null
+  },
+  "debug": {
+    "serial_console": true,
+    "capture_logs": true
+  },
+  "warning": "Example only. Paths and hardware values are intentionally unset."
+}\n

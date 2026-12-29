@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/oosexgang/xnu-uefi",
+  "version": "v0.8.0",
+  "tag_commit": "34f62f9",
+  "target": {
+    "device": "Redmi K70 Pro",
+    "codename": "manet",
+    "soc": "SM8650",
+    "architecture": "aarch64"
+  },
+  "twrp_package": {
+    "file": "Darwin-OpenCore-TWRP.zip",
+    "url": "https://github.com/oosexgang/xnu-uefi/releases/download/v0.8.0/Darwin-OpenCore-TWRP.zip",
+    "sha256": "3ae96a988ec757b38767cef04783b9b89c47a882ba7bf11d69bd0753f83bcbc4",
+    "partition_writes": false
+  },
+  "install_package": {
+    "file": "Darwin-OpenCore-TWRP-install.zip",
+    "url": "https://github.com/oosexgang/xnu-uefi/releases/download/v0.8.0/Darwin-OpenCore-TWRP-install.zip",
+    "sha256": "3b3dcda86103a8bd68fb91b1ee44c9342ce8143e3d1037ec8cf513e62fa70b0b",
+    "use_for_initial_testing": false
+  },
+  "compatibility": "unverified"
+}

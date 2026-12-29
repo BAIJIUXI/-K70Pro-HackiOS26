@@ -1,0 +1,3 @@
+[submodule "third_party/xnu-uefi"]
+	path = third_party/xnu-uefi
+	url = https://github.com/oosexgang/xnu-uefi.git

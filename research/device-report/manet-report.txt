@@ -1,0 +1,22 @@
+===== DEVICE =====
+23117RK66C
+manet
+mivendor
+===== BUILD =====
+17
+OS4.0.4.0.XNMCNXM
+Redmi/manet/manet:17/CP2A.260605.016/OS4.0.4.0.XNMCNXM:user/release-keys
+===== BOOTLOADER =====
+1
+green
+_a
+qcom
+===== KERNEL =====
+Linux localhost 6.1.157-android14-11-g14047afecd8b-ab16012876 #1 SMP PREEMPT Tue Aug  4 11:44:32 UTC 2026 aarch64 Android
+===== DEVICE TREE MODEL =====
+
+===== DEVICE TREE COMPATIBLE =====
+===== MEMORY =====
+MemTotal:       11435404 kB
+MemAvailable:    3504328 kB
+===== DEVICE TREE DIRECTORIES =====

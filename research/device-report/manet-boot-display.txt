@@ -1,0 +1,16 @@
+===== KERNEL CMDLINE =====
+cat: /proc/cmdline: Permission denied
+===== BOOTCONFIG =====
+===== DT PATH =====
+lrwxrwxrwx. 1 root root 29 Dec 30 06:26 /proc/device-tree -> /sys/firmware/devicetree/base
+ls: cannot open directory '/sys/firmware/devicetree/base': Permission denied
+===== DISPLAY SERVICE =====
+cmd: Can't find service: window
+cmd: Can't find service: window
+No command dumpsys found, did you mean:
+ Command dcmpsmk in package dcmtk
+ Command dumpe2fs in package e2fsprogs
+ Command dumpsexp in package libgcrypt
+ Command dumpelf in package pax-utils
+ Command dumpcap in package tshark from the root-repo repository
+ Command dumpcap in package wireshark-qt from the x11-repo repository

@@ -1,0 +1,28 @@
+===== SOC =====
+SM8650
+pineapple
+qcom
+557
+===== BOOT CONFIG =====
+1d84000.ufshc
+soc/1d84000.ufshc
+0
+
+===== DEVICE TREE PATHS =====
+lrwxrwxrwx. 1 root root 29 Dec 30 06:26 /proc/device-tree -> /sys/firmware/devicetree/base
+===== PARTITION NAMES =====
+===== DISPLAY =====
+560
+No command wm found, did you mean:
+ Command rm in package coreutils
+ Command dwm in package dwm from the x11-repo repository
+ Command fm in package fm
+ Command gm in package graphicsmagick
+ Command jwm in package jwm from the x11-repo repository
+ Command nm in package llvm
+ Command mwm in package motif from the x11-repo repository
+ Command am in package termux-am
+ Command pm in package termux-tools
+ Command w3m in package w3m
+ Command wg in package wireguard-tools
+ Command twm in package xorg-twm from the x11-repo repository

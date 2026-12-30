@@ -54,7 +54,7 @@
 - 启动链分析与持久化方案
 - 启动失败恢复及分区安全
 
-**[进入 GSI 永久固化研究](docs/gsi/PERSISTENT_BOOT.md)**
+**[进入 GSI 永久固化研究](https://github.com/BAIJIUXI/-K70Pro-HackiOS27/blob/gsi/docs/gsi/PERSISTENT_BOOT.md)**
 
 ---
 

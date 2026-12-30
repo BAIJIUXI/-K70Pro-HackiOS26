@@ -1,5 +1,31 @@
 # K70Pro-HackiOS26
 
+## Project Branch Navigation
+
+Choose a development branch:
+
+### GSI — Independent GSI Research
+
+GSI source integration, installation documentation,
+device compatibility, boot testing and GPU research.
+
+- [Enter GSI Branch](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/tree/gsi)
+- [GSI Documentation](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/blob/gsi/docs/gsi/README.md)
+
+Original upstream source:
+https://github.com/oosexgang/hakios-xnu-kernel/tree/gsi
+
+### Main — Main Project Development
+
+Main HackiOS26 project, UEFI research,
+device architecture and development records.
+
+- [Enter Main Branch](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/tree/main)
+
+---
+
+# K70Pro-HackiOS26
+
 Experimental research scaffold for Redmi K70 Pro (`manet`) and investigation of a reversible XNU/iOS 26 boot path.
 
 > This is not a working iOS 26 port. It contains no compatible XNU kernel, EFI loader, Apple system image, proprietary firmware, or verified K70 Pro drivers. No successful boot is claimed.

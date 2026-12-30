@@ -58,6 +58,25 @@
 
 ---
 
+## DSU GSI 安装与下载
+
+已有 HackiOS GSI 已在 Redmi K70 Pro 上完成 DSU 真机启动验证。
+
+- [查看 GSI 安装说明、镜像信息与校验值](https://github.com/BAIJIUXI/-K70Pro-HackiOS27/blob/gsi/docs/gsi/README.md)
+- [查看上游 DSU GSI 安装教程](https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md)
+- [下载原始 GSI 镜像](https://drive.google.com/file/d/1FKeFIig5hh92RVkNp7Mi3KDN7nO36Bj5/view)
+
+## 上游来源与作者致谢
+
+本项目使用的原始 HackiOS GSI 并非本仓库原创。
+
+- 上游项目：[OOSEX GANG / HakiOS](https://github.com/oosexgang/hakios-xnu-kernel)
+- 上游开发者：@oodze、@netusd、@chainarb、@wryzzew、@hxfuxyyXD、@hualuo520
+- 原始镜像：HackiOS-GSI-iOS27.2-arm64.img.xz
+- SHA-256：`1e0526052f11eb77bb7e532b631625b4518a0ae8a1a997cbc290d659fa3ee5b5`
+
+原始代码、镜像及第三方组件的版权和许可证归各自作者所有。本仓库主要记录 Redmi K70 Pro 的独立测试、适配和研究。
+
 ## 设备信息
 
 | 项目 | 信息 |

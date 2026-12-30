@@ -1,3 +1,5 @@
+![Redmi K70 Pro HackiOS 27](assets/banner.png)
+
 # HackiOS GSI iOS 27.2 — Redmi K70 Pro
 
 **设备：** Redmi K70 Pro（manet）  

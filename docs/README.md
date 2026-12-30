@@ -22,7 +22,7 @@
 研究设备启动链、UEFI 加载器、TWRPUEFI 启动环境及启动兼容性。
 
 - [UEFI 兼容性研究](UEFI_COMPATIBILITY.md)
-- [TWRPUEFI 启动环境](UEFI_TWR.md)
+- [TWRPUEFI 启动环境](UEFI_TWRP.md)
 - [启动流程研究](BOOT_FLOW.md)
 
 ### 02 · XNU 内核与项目架构

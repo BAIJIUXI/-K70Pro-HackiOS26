@@ -29,41 +29,6 @@
 - [下载原始 GSI 镜像](https://drive.google.com/file/d/1FKeFIig5hh92RVkNp7Mi3KDN7nO36Bj5/view)
 
 ---
-## 🚀 GSI 双方案启动入口
-
-目前收录两种不同的 HackiOS GSI 方案。
-
-### 🟢 方案一：HackiOS GSI · iOS 27.2
-
-**状态：Redmi K70 Pro 已完成 DSU 真机启动验证**
-
-- DSU 启动与系统运行
-- UEFI 启动环境研究
-- GSI 数据保留与永久固化研究
-
-**[进入 HackiOS GSI 研究资料](https://github.com/BAIJIUXI/-K70Pro-HackiOS27/tree/gsi/docs/gsi)**
-
----
-
-### 🟢 方案二：iGSI · 20261225-4
-
-**状态：Redmi K70 Pro 多项硬件功能实测可用**
-
-**空间要求：50GB 以上**
-
-| 功能可用 | 暂不可用 |
-|---|---|
-| Wi-Fi、声音、蓝牙 | USB 调试 |
-| 震动、GPS、屏幕旋转 | App Store |
-| 亮度、GPU、读卡 | Apple ID 服务 |
-| 快充 | Face ID、指纹 |
-
-**[查看 iGSI 详细测试记录](docs/gsi/IGSI.md)**
-
-**[查看 iGSI 官方发布页](https://github.com/erfanoabdi/iGSI/releases/tag/20261225-4)**
-
----
-
 ## 选择研究方向
 
 ### ① 自主构建 iOS 27

@@ -1,3 +1,7 @@
 [submodule "third_party/xnu-uefi"]
 	path = third_party/xnu-uefi
 	url = https://github.com/oosexgang/xnu-uefi.git
+[submodule "upstream/hakios-xnu-kernel"]
+	path = upstream/hakios-xnu-kernel
+	url = https://github.com/oosexgang/hakios-xnu-kernel.git
+	branch = gsi

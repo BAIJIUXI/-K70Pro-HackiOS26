@@ -1,3 +1,46 @@
+## GSI — Source, Credits & K70 Pro Compatibility
+
+### Redmi K70 Pro real-device test
+
+| Component | Result |
+|---|---|
+| GSI boot and runtime | Working |
+| Wi-Fi | Working normally |
+| Bluetooth | Working normally |
+| GPU | Not working correctly; under investigation |
+
+Device: Xiaomi Redmi K70 Pro (manet)
+SoC: Qualcomm Snapdragon 8 Gen 3 (SM8650)
+Architecture: ARM64
+
+### Original project and author credits
+
+This GSI is not an original implementation created by this repository.
+
+- Upstream project: https://github.com/oosexgang/hakios-xnu-kernel
+- Upstream GSI branch: https://github.com/oosexgang/hakios-xnu-kernel/tree/gsi
+- GSI-specific source fork: https://github.com/oosexgang/hakios-gsi
+- GSI author identified by upstream NOTICE.md: **vcvkk**
+- Referenced commit: `39b2010b`
+- Original author and third-party credits:
+  https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/NOTICE.md
+- Original installation guide:
+  https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md
+
+The original GSI and upstream source belong to their respective authors.
+Our contribution is independent Redmi K70 Pro testing and adaptation research.
+
+### Can GSI achieve persistent HackiOS boot?
+
+Current upstream installation uses Android DSU.
+It does not replace Android, and a normal reboot returns to Android.
+
+Our research goal is to investigate persistent HackiOS boot on the K70 Pro.
+
+This is not yet implemented or verified.
+Persistent GSI boot does not mean a native iOS installation.
+GPU and other hardware compatibility also require further work.
+
 # K70Pro-HackiOS26
 
 ## Project Branch Navigation

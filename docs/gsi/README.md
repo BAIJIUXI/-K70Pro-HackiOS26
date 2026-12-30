@@ -46,3 +46,47 @@ will be attributed to this repository.
 ## 4. Upstream Documentation
 
 https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md
+
+## 7. Credits & Original Authors
+
+### Original Upstream Project
+
+Project: HakiOS
+Organization: OOSEX GANG
+GitHub: https://github.com/oosexgang
+
+Upstream repository:
+https://github.com/oosexgang/hakios-xnu-kernel
+
+Upstream GSI branch:
+https://github.com/oosexgang/hakios-xnu-kernel/tree/gsi
+
+### Upstream Developers
+
+The upstream repository lists the following developers:
+
+- @oodze
+- @netusd
+- @chainarb
+- @wryzzew
+- @hxfuxyyXD
+- @hualuo520 (Rhaenja Hun｜杭润嘉, Developer / Sponsor)
+
+All original source code, GSI implementation,
+and upstream contributions are credited to
+their respective authors and contributors.
+
+### Independent Device Testing
+
+Redmi K70 Pro (manet) testing and adaptation
+documentation in this repository are independent
+research contributions.
+
+Device test results:
+- GSI boots and runs on the device.
+- Wi-Fi works normally.
+- Bluetooth works normally.
+- GPU is not working correctly yet.
+
+This project does not claim authorship
+of the original HakiOS GSI or upstream source code.

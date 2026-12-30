@@ -20,6 +20,15 @@
 
 ---
 
+## DSU GSI 安装与下载
+
+已有 HackiOS GSI 已在 Redmi K70 Pro 上完成 DSU 真机启动验证。
+
+- [查看 GSI 安装说明、镜像信息与校验值](https://github.com/BAIJIUXI/-K70Pro-HackiOS27/blob/gsi/docs/gsi/README.md)
+- [查看上游 DSU GSI 安装教程](https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md)
+- [下载原始 GSI 镜像](https://drive.google.com/file/d/1FKeFIig5hh92RVkNp7Mi3KDN7nO36Bj5/view)
+
+---
 ## 选择研究方向
 
 ### ① 自主构建 iOS 27
@@ -58,14 +67,6 @@
 
 ---
 
-## DSU GSI 安装与下载
-
-已有 HackiOS GSI 已在 Redmi K70 Pro 上完成 DSU 真机启动验证。
-
-- [查看 GSI 安装说明、镜像信息与校验值](https://github.com/BAIJIUXI/-K70Pro-HackiOS27/blob/gsi/docs/gsi/README.md)
-- [查看上游 DSU GSI 安装教程](https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md)
-- [下载原始 GSI 镜像](https://drive.google.com/file/d/1FKeFIig5hh92RVkNp7Mi3KDN7nO36Bj5/view)
-
 ## 上游来源与作者致谢
 
 本项目使用的原始 HackiOS GSI 并非本仓库原创。
@@ -98,3 +99,6 @@
 GSI 真机启动验证不代表所有硬件功能均已适配，也不代表设备已经实现原生 iOS 启动。所有尚未完成的功能均以实际测试结果为准。
 
 请尊重上游作者、原始项目、版权声明及适用许可证。不要随意刷写未经验证的底层分区镜像。
+
+本项目仅用于个人学习与技术研究，非商业用途。
+若原作者认为有不妥，请联系删除或调整。

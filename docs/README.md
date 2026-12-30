@@ -1,6 +1,6 @@
-# 自主构建 iOS｜研究中心
+# HackiOS 27｜自主构建 iOS 27 研究中心
 
-围绕 Redmi K70 Pro（manet），从启动环境、UEFI、XNU 内核到硬件驱动，逐步研究 iOS 运行环境的构建与设备适配。
+围绕 Redmi K70 Pro（manet），以 iOS 27 为目标版本，从开发环境、启动环境、UEFI、XNU 内核到硬件驱动，逐步研究 iOS 27 运行环境的构建与设备适配。
 
 ---
 
@@ -9,6 +9,7 @@
 | 项目 | 内容 |
 |---|---|
 | 目标设备 | Redmi K70 Pro（manet） |
+| 目标系统 | iOS 27 |
 | 处理器平台 | Snapdragon 8 Gen 3 |
 | 平台代号 | SM8650 |
 | 研究方向 | UEFI、XNU、设备树、硬件驱动 |

@@ -8,4 +8,4 @@ Starting points for source review, not proof of K70 Pro compatibility:
 - Linux kernel source: https://github.com/torvalds/linux
 - Android kernel documentation: https://source.android.com/docs/core/architecture/kernel
 
-Inspect each repository's current license, supported devices, branches, build instructions and activity. Do not assume existing HackiOS GSI/UEFI flows support iOS 26 or `manet`.
+Inspect each repository's current license, supported devices, branches, build instructions and activity. Do not assume existing HackiOS GSI/UEFI flows support iOS 27 or `manet`.

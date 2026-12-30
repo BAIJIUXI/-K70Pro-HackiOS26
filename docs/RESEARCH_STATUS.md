@@ -1,4 +1,4 @@
-# K70 Pro HackiOS 26 — Research Status
+# K70 Pro HackiOS 27 — Research Status
 Date: 2026-12-30
 
 ## 1. Device target
@@ -69,7 +69,7 @@ ARM64 support alone does not establish compatibility with Qualcomm SM8650.
 ## 3. Current engineering assessment
 
 - No verified manet XNU boot is claimed by this project.
-- No iOS 26 kernel or system image is included.
+- No iOS 27 kernel or system image is included.
 - No complete manet XNU driver set is available here.
 - Display, touch, storage, USB, networking and GPU must be validated separately.
 - A working Android driver does not prove XNU compatibility.

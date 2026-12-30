@@ -204,3 +204,11 @@ Temporary/memory boot means the loader and minimum boot payload are staged trans
 5. Add only legally obtained, verified artifacts locally.
 
 No fake kernel, EFI binary, device tree or flashable ZIP is included. Do not flash unverified images or write to Android partitions during initial research.
+
+
+## GSI 持久化启动研究
+
+针对 Redmi K70 Pro（manet）的 HackiOS GSI 持续启动研究，包含 DSU Sticky Mode、数据保留和后续原生启动研究方向。
+
+详细文档：[查看中文持久化启动研究](docs/gsi/PERSISTENT_BOOT.md)
+

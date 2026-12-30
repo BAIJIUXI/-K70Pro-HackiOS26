@@ -1,6 +1,6 @@
 # HackiOS 27
 
-## Redmi K70 Pro 运行 iOS 27
+## 红米 K70 Pro 运行 iOS 27
 
 **目标设备：** Redmi K70 Pro（manet）
 

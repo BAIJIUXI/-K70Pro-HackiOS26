@@ -1,214 +1,72 @@
-## GSI — Source, Credits & K70 Pro Compatibility
-
-## Original Project & Full Credits
-
-This project uses and studies the upstream HackiOS GSI.
-The original GSI, upstream source code and third-party
-components are NOT original works of this repository.
-
-### Upstream Project
-
-- Project: HakiOS
-- Organization: OOSEX GANG
-- Maintained repository:
-  https://github.com/oosexgang/hakios-xnu-kernel
-- GSI source branch:
-  https://github.com/oosexgang/hakios-xnu-kernel/tree/gsi
-- GSI installation guide:
-  https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md
-- Upstream notices:
-  https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/NOTICE.md
-
-### Upstream Developers
-
-The upstream project's README lists these developers:
-
-- @oodze
-- @netusd
-- @chainarb
-- @wryzzew
-- @hxfuxyyXD
-- @hualuo520 — Rhaenja Hun (Developer / Sponsor)
-
-This is the upstream project's developer list.
-It does not imply that every person individually authored
-the GSI image or every component.
-
-### GSI Source Attribution
-
-- Original GSI source fork:
-  https://github.com/oosexgang/hakios-gsi
-- Original GSI image:
-  HackiOS-GSI-iOS27.2-arm64.img.xz
-- Original download:
-  https://drive.google.com/file/d/1FKeFIig5hh92RVkNp7Mi3KDN7nO36Bj5/view
-
-SHA-256:
-1e0526052f11eb77bb7e532b631625b4518a0ae8a1a997cbc290d659fa3ee5b5
-
-The image is attributed to its upstream distribution source.
-This repository does not claim to have created the image.
-
-### Licensing & Copyright
-
-According to the upstream project:
-
-- XNU-derived kernel modifications: Apple Public Source License 2.0 (APSL 2.0).
-- Other upstream project-owned components: MIT License.
-- Third-party components: their respective original licenses.
-- Apple system images, firmware and trademarks remain the property of their respective owners.
-
-Please consult the upstream LICENSE, NOTICE and
-THIRD_PARTY_LICENSES.md before redistributing any component.
-
-### Our Independent Contribution
-
-This repository independently documents:
-
-- Redmi K70 Pro (manet) GSI boot testing.
-- Actual device runtime observations.
-- Wi-Fi and Bluetooth compatibility testing.
-- GPU compatibility investigation.
-- Device-specific adaptation and future persistent-boot research.
-
-Current test results:
-
-| Component | Result |
-|---|---|
-| GSI boot and runtime | Working |
-| Wi-Fi | Working normally |
-| Bluetooth | Working normally |
-| GPU | Not working correctly |
-
-Persistent boot is a research objective, not a completed feature.
-The current DSU installation does not permanently replace Android.
-
-### Project Independence
-
-This is an independent community research project.
-It is not an official Apple product and is not affiliated
-with or endorsed by Apple, Xiaomi or Qualcomm.
-
-All original authors, copyright notices and applicable
-licenses must be respected.
-
----
-
-
-### Redmi K70 Pro real-device test
-
-| Component | Result |
-|---|---|
-| GSI boot and runtime | Working |
-| Wi-Fi | Working normally |
-| Bluetooth | Working normally |
-| GPU | Not working correctly; under investigation |
-
-Device: Xiaomi Redmi K70 Pro (manet)
-SoC: Qualcomm Snapdragon 8 Gen 3 (SM8650)
-Architecture: ARM64
-
-### Original project and author credits
-
-This GSI is not an original implementation created by this repository.
-
-- Upstream project: https://github.com/oosexgang/hakios-xnu-kernel
-- Upstream GSI branch: https://github.com/oosexgang/hakios-xnu-kernel/tree/gsi
-- GSI-specific source fork: https://github.com/oosexgang/hakios-gsi
-- GSI author identified by upstream NOTICE.md: **vcvkk**
-- Referenced commit: `39b2010b`
-- Original author and third-party credits:
-  https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/NOTICE.md
-- Original installation guide:
-  https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md
-
-The original GSI and upstream source belong to their respective authors.
-Our contribution is independent Redmi K70 Pro testing and adaptation research.
-
-### Can GSI achieve persistent HackiOS boot?
-
-Current upstream installation uses Android DSU.
-It does not replace Android, and a normal reboot returns to Android.
-
-Our research goal is to investigate persistent HackiOS boot on the K70 Pro.
-
-This is not yet implemented or verified.
-Persistent GSI boot does not mean a native iOS installation.
-GPU and other hardware compatibility also require further work.
-
 # K70Pro-HackiOS26
 
-## Project Branch Navigation
+面向 Redmi K70 Pro（manet）的 HackiOS / XNU 启动与 GSI 兼容性社区研究项目。
 
-Choose a development branch:
+> 本项目属于实验性研究，并非已经实现的原生 iOS 26 移植，也不是 Apple 官方产品。
 
-### GSI — Independent GSI Research
+## 项目分支
 
-GSI source integration, installation documentation,
-device compatibility, boot testing and GPU research.
+- [GSI 分支](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/tree/gsi)：GSI 整合、安装、兼容性和 GPU 研究。
+- [主分支](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/tree/main)：设备架构、启动链及主项目研究。
 
-- [Enter GSI Branch](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/tree/gsi)
-- [GSI Documentation](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/blob/gsi/docs/gsi/README.md)
+## GSI 来源与开发者
 
-Original upstream source:
-https://github.com/oosexgang/hakios-xnu-kernel/tree/gsi
+本项目使用并研究上游 HackiOS GSI，原始镜像和上游代码并非本仓库原创。
 
-### Main — Main Project Development
+- 上游项目：https://github.com/oosexgang/hakios-xnu-kernel
+- GSI 分支：https://github.com/oosexgang/hakios-xnu-kernel/tree/gsi
+- GSI 源码：https://github.com/oosexgang/hakios-gsi
+- [安装指南](https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md)
+- [上游 NOTICE](https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/NOTICE.md)
 
-Main HackiOS26 project, UEFI research,
-device architecture and development records.
+上游 README 列出的开发者：
+@oodze、@netusd、@chainarb、@wryzzew、@hxfuxyyXD、@hualuo520。
 
-- [Enter Main Branch](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/tree/main)
+以上是上游开发者名单，不代表每个人都单独制作了 GSI 镜像或所有组件。
 
----
+**原始镜像：** `HackiOS-GSI-iOS27.2-arm64.img.xz`
 
-# K70Pro-HackiOS26
+[原始下载地址](https://drive.google.com/file/d/1FKeFIig5hh92RVkNp7Mi3KDN7nO36Bj5/view)
 
-Experimental research scaffold for Redmi K70 Pro (`manet`) and investigation of a reversible XNU/iOS 26 boot path.
+**SHA-256：**
+`1e0526052f11eb77bb7e532b631625b4518a0ae8a1a997cbc290d659fa3ee5b5`
 
-> This is not a working iOS 26 port. It contains no compatible XNU kernel, EFI loader, Apple system image, proprietary firmware, or verified K70 Pro drivers. No successful boot is claimed.
+各组件版权及许可遵循上游声明和第三方原始许可证。Apple 系统镜像、固件及商标归其各自权利人所有。
 
-## Target
-- Device: Redmi K70 Pro
-- Codename: `manet`
-- SoC: Qualcomm SM8650 / Snapdragon 8 Gen 3
-- Architecture: ARM64
+## Redmi K70 Pro 实机测试
 
-## Goals
-1. Research a reversible temporary boot path without repartitioning or replacing Android.
-2. Establish device-specific firmware/UEFI handoff.
-3. Evaluate XNU platform compatibility.
-4. Bring up debug output, display and touch first.
-5. Investigate storage, USB, power, networking and GPU separately.
+设备：Redmi K70 Pro（manet）  
+芯片：Snapdragon 8 Gen 3（SM8650）  
+架构：ARM64
 
-## Important technical reality
-iOS is not a generic ARM64 operating system. A port requires compatible firmware handoff, SoC/platform support in XNU, a coherent boot environment and system image, plus device-specific drivers and services. An iPhone IPSW or another Android device's kernel is not automatically compatible with `manet`.
+| 测试项目 | 结果 |
+|---|---|
+| GSI 启动与运行 | 正常 |
+| Wi-Fi | 正常 |
+| 蓝牙 | 正常 |
+| GPU | 尚未正常工作，调查中 |
 
-## Layout
-```text
-docs/       architecture, device notes, safety, roadmap, driver matrix
-config/     example target configuration
-scripts/    host checks and artifact checksum verification
-artifacts/  local-only binary outputs (not committed)
-research/   upstream source references
-```
-
-## Memory boot clarification
-Temporary/memory boot means the loader and minimum boot payload are staged transiently (for example in RAM). It does **not** mean the entire iOS installation must be placed in RAM. The system root may be accessed separately from storage; the actual design remains to be proven.
-
-## First steps
-1. Read `docs/SAFETY.md`.
-2. Record exact device firmware/build and bootloader state in a private lab log.
-3. Review `docs/DRIVER_MATRIX.md`.
-4. Run `scripts/check-host.sh`.
-5. Add only legally obtained, verified artifacts locally.
-
-No fake kernel, EFI binary, device tree or flashable ZIP is included. Do not flash unverified images or write to Android partitions during initial research.
-
+以上为本仓库独立实机测试结果，不代表上游官方兼容性承诺。
 
 ## GSI 持久化启动研究
 
-针对 Redmi K70 Pro（manet）的 HackiOS GSI 持续启动研究，包含 DSU Sticky Mode、数据保留和后续原生启动研究方向。
+研究目标是让 GSI 在重启后持续启动，并保留相关数据。
 
-详细文档：[查看中文持久化启动研究](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/blob/gsi/docs/gsi/PERSISTENT_BOOT.md)
+目前仍处于研究阶段，尚未实现或验证永久启动。现有 DSU 安装不会永久替换 Android，也不代表已经实现原生 iOS 安装。
 
+[查看中文持久化启动研究](https://github.com/BAIJIUXI/-K70Pro-HackiOS26/blob/gsi/docs/gsi/PERSISTENT_BOOT.md)
+
+## 主项目研究方向
+
+- 可回退的临时启动方案
+- 设备固件与启动链研究
+- XNU 平台适配
+- 显示、触控、存储、USB、网络及 GPU 驱动研究
+
+临时内存启动不意味着整个 iOS 系统都必须装入 RAM，具体启动和存储方案仍需验证。
+
+**安全提醒：** 不要刷入未经验证的启动镜像或修改 Android 分区。
+
+---
+
+本项目为独立社区研究，与 Apple、Xiaomi 或 Qualcomm 无官方隶属、合作或背书关系。请尊重原作者、版权声明及适用许可证。

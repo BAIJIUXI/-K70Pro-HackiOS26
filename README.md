@@ -1,5 +1,100 @@
 ## GSI — Source, Credits & K70 Pro Compatibility
 
+## Original Project & Full Credits
+
+This project uses and studies the upstream HackiOS GSI.
+The original GSI, upstream source code and third-party
+components are NOT original works of this repository.
+
+### Upstream Project
+
+- Project: HakiOS
+- Organization: OOSEX GANG
+- Maintained repository:
+  https://github.com/oosexgang/hakios-xnu-kernel
+- GSI source branch:
+  https://github.com/oosexgang/hakios-xnu-kernel/tree/gsi
+- GSI installation guide:
+  https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/doc/gsi/install.md
+- Upstream notices:
+  https://github.com/oosexgang/hakios-xnu-kernel/blob/gsi/NOTICE.md
+
+### Upstream Developers
+
+The upstream project's README lists these developers:
+
+- @oodze
+- @netusd
+- @chainarb
+- @wryzzew
+- @hxfuxyyXD
+- @hualuo520 — Rhaenja Hun (Developer / Sponsor)
+
+This is the upstream project's developer list.
+It does not imply that every person individually authored
+the GSI image or every component.
+
+### GSI Source Attribution
+
+- Original GSI source fork:
+  https://github.com/oosexgang/hakios-gsi
+- Original GSI image:
+  HackiOS-GSI-iOS27.2-arm64.img.xz
+- Original download:
+  https://drive.google.com/file/d/1FKeFIig5hh92RVkNp7Mi3KDN7nO36Bj5/view
+
+SHA-256:
+1e0526052f11eb77bb7e532b631625b4518a0ae8a1a997cbc290d659fa3ee5b5
+
+The image is attributed to its upstream distribution source.
+This repository does not claim to have created the image.
+
+### Licensing & Copyright
+
+According to the upstream project:
+
+- XNU-derived kernel modifications: Apple Public Source License 2.0 (APSL 2.0).
+- Other upstream project-owned components: MIT License.
+- Third-party components: their respective original licenses.
+- Apple system images, firmware and trademarks remain the property of their respective owners.
+
+Please consult the upstream LICENSE, NOTICE and
+THIRD_PARTY_LICENSES.md before redistributing any component.
+
+### Our Independent Contribution
+
+This repository independently documents:
+
+- Redmi K70 Pro (manet) GSI boot testing.
+- Actual device runtime observations.
+- Wi-Fi and Bluetooth compatibility testing.
+- GPU compatibility investigation.
+- Device-specific adaptation and future persistent-boot research.
+
+Current test results:
+
+| Component | Result |
+|---|---|
+| GSI boot and runtime | Working |
+| Wi-Fi | Working normally |
+| Bluetooth | Working normally |
+| GPU | Not working correctly |
+
+Persistent boot is a research objective, not a completed feature.
+The current DSU installation does not permanently replace Android.
+
+### Project Independence
+
+This is an independent community research project.
+It is not an official Apple product and is not affiliated
+with or endorsed by Apple, Xiaomi or Qualcomm.
+
+All original authors, copyright notices and applicable
+licenses must be respected.
+
+---
+
+
 ### Redmi K70 Pro real-device test
 
 | Component | Result |

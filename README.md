@@ -1,3 +1,5 @@
+![Redmi K70 Pro HackiOS 27](assets/banner.png)
+
 # HackiOS 27
 
 ## 红米 K70 Pro 运行 iOS 27

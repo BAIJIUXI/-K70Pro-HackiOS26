@@ -1,0 +1,136 @@
+===== GPU =====
+14960:		msm_gpu: qcom,kgsl-3d0@3d00000 {
+14961-			nvmem-cell-names = "speed_bin";
+14962-			nvmem-cells = <0x3f0>;
+14963-			qcom,bus-table-ddr = <0x00 0x209a8e 0x2dc6c0 0x5caf6a 0x65ce03 0x7cb163 0xa3140c 0xbdf5c2 0xdbb3e5 0xfbc520>;
+14964-			qcom,bus-table-cnoc = <0x00 0x64>;
+14965-			interconnect-names = "gpu_icc_path";
+14966-			interconnects = <0x52 0x11 0x40 0x200>;
+14967-			qcom,tzone-names = "gpuss-0", "gpuss-1", "gpuss-2", "gpuss-3", "gpuss-4", "gpuss-5", "gpuss-6", "gpuss-7";
+14968-			qcom,gpu-qdss-stm = <0x161c0000 0x40000>;
+14969-			qcom,ubwc-mode = <0x04>;
+14970-			qcom,min-access-length = <0x20>;
+14971-			qcom,chipid = <0x43051401>;
+14972-			qcom,gpu-model = "Adreno750v2";
+14973-			clock-names = "gcc_gpu_memnoc_gfx", "gcc_gpu_snoc_dvm_gfx", "gpu_cc_ahb", "apb_pclk";
+14974-			clocks = <0x2c 0x25 0x2c 0x26 0x4d 0x00 0x3e 0x00>;
+14975-			interrupt-names = "kgsl_3d0_irq";
+14976-			interrupts = <0x00 0x12c 0x04>;
+14977-			reg-names = "kgsl_3d0_reg_memory", "cx_dbgc", "rscc", "cx_misc", "qdss_gfx", "qdss_etr", "qdss_tmc";
+14978-			reg = <0x3d00000 0x40000 0x3d61000 0x3000 0x3d50000 0x10000 0x3d9e000 0x2000 0x10900000 0x80000 0x10048000 0x8000 0x10b05000 0x1000>;
+14979-			status = "ok";
+14980-			compatible = "qcom,adreno-gpu-gen7-9-1", "qcom,kgsl-3d0";
+14981-			#cooling-cells = <0x02>;
+14982-			phandle = <0x91>;
+14983-
+14984-			zap-shader {
+14985-				memory-region = <0x300>;
+14986-			};
+14987-
+14988-			qcom,gpu-mempools {
+14989-				compatible = "qcom,gpu-mempools";
+14990-				#size-cells = <0x00>;
+14991-				#address-cells = <0x01>;
+14992-
+14993-				qcom,gpu-mempool@0 {
+14994-					qcom,mempool-reserved = <0x800>;
+14995-					qcom,mempool-page-size = <0x1000>;
+===== GMU =====
+36331:		gmu: qcom,gmu@3d69000 {
+36332-			phandle = <0x5eb>;
+36333-			mbox-names = "aop";
+36334-			mboxes = <0x3cc 0x00>;
+36335-			qcom,ipc-core = <0x400000 0x140000>;
+36336-			qcom,iommu-dma = "disabled";
+36337-			iommus = <0xfc 0x05 0x00>;
+36338-			qcom,gmu-perf-ddr-bw = <0x2dc6c0>;
+36339-			qcom,gmu-freq-table = <0xf7f4900 0x40 0x2540be40 0x80>;
+36340-			clock-names = "gmu_clk", "cxo_clk", "axi_clk", "memnoc_clk", "ahb_clk", "hub_clk";
+36341-			clocks = <0x4d 0x04 0x4d 0x06 0x2c 0x0e 0x2c 0x25 0x4d 0x00 0x4d 0x15>;
+36342-			vdd-supply = <0x409>;
+36343-			vddcx-supply = <0xf6>;
+36344-			regulator-names = "vddcx", "vdd";
+36345-			interrupt-names = "hfi", "gmu";
+36346-			interrupts = <0x00 0x130 0x04 0x00 0x131 0x04>;
+36347-			reg-names = "gmu", "gmu_pdc", "gmu_ao_blk_dec0";
+36348-			reg = <0x3d68000 0x37000 0xb280000 0x10000 0x3d40000 0x10000>;
+36349-			compatible = "qcom,gen7-gmu";
+36350-		};
+36351-
+36352-		coresight_cx_dgbc: qcom,gpu-coresight-cx {
+36353-			phandle = <0x5ec>;
+36354-			coresight-atid = <0x34>;
+36355-			coresight-name = "coresight-gfx-cx";
+36356-			compatible = "qcom,gpu-coresight-cx";
+36357-
+36358-			out-ports {
+36359-
+36360-				port {
+36361-
+36362-					cx_dbgc_out_funnel_gfx: endpoint {
+36363-						phandle = <0x5e6>;
+36364-						remote-endpoint = <0x5e3>;
+36365-					};
+36366-				};
+===== DISPLAY =====
+35:		bootargs = "kpti=0 swiotlb=noforce kernel.panic_on_rcu_stall=1 fw_devlink.strict=1 service_locator.enable=1 rcupdate.rcu_expedited=1 rcu_nocbs=0-7 irqaffinity=0-1 cpufreq.default_governor=performance sysctl.kernel.sched_pelt_multiplier=4 no-steal-acc cgroup.memory=nokmem,nosocket printk.console_no_auto_verbose=0 kasan=off service_locator.enable=1 loop.max_part=7 no-steal-acc can.stats_timer=0 ufs_qcom.crash_on_ber=n ftrace_dump_on_oops firmware_class.path=/vendor/firmware_mnt/image,/vendor/firmware_mnt/image/kiwi,/vendor/vm-system/oemvm/boot,/vendor/vm-system/trustedvm/boot pcie_ports=compat disable_dma32=on pci-msm-drv.pcie_sm_regs=0x1D07000,0x1040,0x1048,0x3000,0x2 slub_debug=- video=vfb:640x400,bpp=32,memsize=3072000 erofs.reserved_pages=64 swinfo.fingerprint=manet:14/OS4.0.3.1.XNMCN:user mtdoops.fingerprint=manet:14/OS4.0.3.1.XNMCN:user bootconfig  bootinfo.pureason=0x40001 bootinfo.pdreason=0x2 msm_sharedmem.cma_already_panic=0 debug_ext.initrd_size=40380 spidev.bufsiz=16384 hwid.hwid_value=589824 hwid.project=3 hwid.build_adc=16751 hwid.project_adc=13109 msm_drm.dsi_display0=qcom,mdss_dsi_n11u_42_02_0a_dsc_cmd: msm_drm.oled_wp=01f1030003030105 msm_drm.debugpolicy=0x20 msm_drm.cell_id=AG353B106JA65 rootwait ro init=/init silent_boot.mode=nonsilent log_buf_len=2M loglevel=6 console=ttynull block2mtd.block2mtd=/dev/block/by-name/oops,2097152 mtdoops.mtddev=0 mtdoops.record_size=2097152 mtdoops.dump_oops=1 printk.always_kmsg_dump=1 mtdoops.boot_mode=0 mtdoops.boot_index=413";
+76:		dump_display_mem: dump_display_region@816e0000 {
+233:		non_secure_display_memory: non_secure_display_region {
+6873:				sde_dsi_active {
+6888:				sde_dsi_suspend {
+6903:				sde_dsi1_active {
+6918:				sde_dsi1_suspend {
+8665:					compatible = "qcom,sde-rsc-rpmh";
+12391:					display-test-config1 {
+12398:					display-test-config2 {
+12405:					display-test-config3 {
+12412:					display-test-config4 {
+12437:					display_cdev1 {
+12442:					display_cdev2 {
+12447:					display_cdev3 {
+12452:					display_cdev4 {
+12642:			display_therm {
+12783:					display_therm {
+12785:						display_therm_default {
+12801:					display_panel_avdd_default {
+13852:					pm8550_display_therm {
+13854:						label = "pm8550_display_therm";
+16142:		mdss_0_disp_cc_mdss_core_gdsc: disp_cc_mdss_core_gdsc: qcom,gdsc@af09000 {
+16145:			regulator-name = "disp_cc_mdss_core_gdsc";
+16158:		mdss_0_disp_cc_mdss_core_int2_gdsc: disp_cc_mdss_core_int2_gdsc: qcom,gdsc@af0b000 {
+16161:			regulator-name = "disp_cc_mdss_core_int2_gdsc";
+16172:		mdss_1_disp_cc_mdss_core_gdsc: qcom,gdsc@a909000 {
+16175:			regulator-name = "mdss_1_disp_cc_mdss_core_gdsc";
+16185:		mdss_1_disp_cc_mdss_core_int2_gdsc: qcom,gdsc@a90b000 {
+16188:			regulator-name = "mdss_1_disp_cc_mdss_core_int2_gdsc";
+17140:			qcom,display {
+17141:				qcom,dma-heap-name = "qcom,display";
+18992:		tpdm_mdss: tpdm@10c60000 {
+18997:			coresight-name = "coresight-tpdm-mdss";
+19007:					tpdm_mdss_out_funnel_multimedia: endpoint {
+20444:					funnel_multimedia_in_tpdm_mdss: endpoint {
+23251:		mdss_dl_cti: cti@10c61000 {
+23255:			coresight-name = "coresight-cti-mdss_dl_cti";
+24054:			display_fps: display-fps {
+24107:			clock-names = "cam_cc_ife_0_clk_src", "cam_cc_ife_1_clk_src", "cam_cc_ife_2_clk_src", "cam_cc_csid_clk_src", "cam_cc_sfe_0_clk_src", "cam_cc_sfe_1_clk_src", "cam_cc_sfe_2_clk_src", "cam_cc_ipe_nps_clk_src", "cam_cc_bps_clk_src", "cam_cc_ife_lite_clk_src", "cam_cc_jpeg_clk_src", "cam_cc_camnoc_axi_rt_clk_src", "cam_cc_ife_lite_csid_clk_src", "cam_cc_icp_clk_src", "cam_cc_cphy_rx_clk_src", "cam_cc_csi0phytimer_clk_src", "cam_cc_csi1phytimer_clk_src", "cam_cc_csi2phytimer_clk_src", "cam_cc_csi3phytimer_clk_src", "cam_cc_csi4phytimer_clk_src", "cam_cc_csi5phytimer_clk_src", "cam_cc_csi6phytimer_clk_src", "cam_cc_csi7phytimer_clk_src", "cam_cc_cci_0_clk_src", "cam_cc_cci_1_clk_src", "cam_cc_cci_2_clk_src", "cam_cc_slow_ahb_clk_src", "cam_cc_fast_ahb_clk_src", "cam_cc_cre_clk_src", "video_cc_mvs1_clk_src", "disp_cc_mdss_mdp_clk_src", "disp_cc_mdss_dptx0_link_clk_src", "video_cc_mvs0_clk_src";
+26348:		mdss_mdp: qcom,mdss_mdp@ae00000 {
+26350:			qcom,sde-dspp-ltm-off = <0x15300 0x14300 0x13300 0x12300>;
+26351:			qcom,sde-dspp-ltm-version = <0x10002>;
+26352:			qcom,sde-ib-bw-vote = <0x2625a0 0x00 0xc3500>;
+26353:			qcom,sde-wakeup-with-touch;
+===== RESERVED MEMORY =====
+58:	reserved_memory: reserved-memory {
+59-		#address-cells = <0x02>;
+60-		#size-cells = <0x02>;
+61-		ranges;
+62-		phandle = <0x2f1>;
+63-
+===== DEVICE COMPATIBLE =====
+8665:					compatible = "qcom,sde-rsc-rpmh";
+14980:			compatible = "qcom,adreno-gpu-gen7-9-1", "qcom,kgsl-3d0";
+16486:			compatible = "qcom,qsmmu-v500", "qcom,adreno-smmu";
+26521:			compatible = "qcom,sde-kms";
+32559:			compatible = "qcom,sde-rsc";
+32572:			compatible = "qcom,smmu_sde_unsec";
+32581:			compatible = "qcom,smmu_sde_sec";
+36349:			compatible = "qcom,gen7-gmu";

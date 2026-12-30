@@ -1,0 +1,1534 @@
+	model = "Qualcomm Technologies, Inc. Manet based on SM8650";
+	compatible = "qcom,pineapple-mtp", "qcom,pineapple", "qcom,pineapplep-mtp", "qcom,pineapplep", "qcom,mtp";
+		ddr_device_type = <0x08>;
+		ufs_ffu_batterystatus = <0x00>;
+		ufs_ffu_bootreason = <0x20>;
+		device_type = "memory";
+		bootargs = "kpti=0 swiotlb=noforce kernel.panic_on_rcu_stall=1 fw_devlink.strict=1 service_locator.enable=1 rcupdate.rcu_expedited=1 rcu_nocbs=0-7 irqaffinity=0-1 cpufreq.default_governor=performance sysctl.kernel.sched_pelt_multiplier=4 no-steal-acc cgroup.memory=nokmem,nosocket printk.console_no_auto_verbose=0 kasan=off service_locator.enable=1 loop.max_part=7 no-steal-acc can.stats_timer=0 ufs_qcom.crash_on_ber=n ftrace_dump_on_oops firmware_class.path=/vendor/firmware_mnt/image,/vendor/firmware_mnt/image/kiwi,/vendor/vm-system/oemvm/boot,/vendor/vm-system/trustedvm/boot pcie_ports=compat disable_dma32=on pci-msm-drv.pcie_sm_regs=0x1D07000,0x1040,0x1048,0x3000,0x2 slub_debug=- video=vfb:640x400,bpp=32,memsize=3072000 erofs.reserved_pages=64 swinfo.fingerprint=manet:14/OS4.0.3.1.XNMCN:user mtdoops.fingerprint=manet:14/OS4.0.3.1.XNMCN:user bootconfig  bootinfo.pureason=0x40001 bootinfo.pdreason=0x2 msm_sharedmem.cma_already_panic=0 debug_ext.initrd_size=40380 spidev.bufsiz=16384 hwid.hwid_value=589824 hwid.project=3 hwid.build_adc=16751 hwid.project_adc=13109 msm_drm.dsi_display0=qcom,mdss_dsi_n11u_42_02_0a_dsc_cmd: msm_drm.oled_wp=01f1030003030105 msm_drm.debugpolicy=0x20 msm_drm.cell_id=AG353B106JA65 rootwait ro init=/init silent_boot.mode=nonsilent log_buf_len=2M loglevel=6 console=ttynull block2mtd.block2mtd=/dev/block/by-name/oops,2097152 mtdoops.mtddev=0 mtdoops.record_size=2097152 mtdoops.dump_oops=1 printk.always_kmsg_dump=1 mtdoops.boot_mode=0 mtdoops.boot_index=413";
+		ufshc1 = "/soc/ufshc@1d84000";
+		dump_display_mem: dump_display_region@816e0000 {
+			compatible = "qcom,cmd-db";
+			compatible = "qcom,smem";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+		non_secure_display_memory: non_secure_display_region {
+			compatible = "shared-dma-pool";
+		gpu_micro_code_mem: gpu_microcode_region@9b09a000 {
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "ramoops";
+			compatible = "shared-dma-pool";
+			compatible = "shared-dma-pool";
+			compatible = "qcom,scm-v1.1", "qcom,scm";
+			compatible = "qcom,smcinvoke";
+			compatible = "qcom,tee-shared-memory-bridge";
+		CPU0: cpu@0 {
+			device_type = "cpu";
+			compatible = "qcom,kryo";
+				compatible = "arm,arch-cache";
+					compatible = "arm,arch-cache";
+		CPU1: cpu@100 {
+			device_type = "cpu";
+			compatible = "qcom,kryo";
+		CPU2: cpu@200 {
+			device_type = "cpu";
+			compatible = "qcom,kryo";
+				compatible = "arm,arch-cache";
+		CPU3: cpu@300 {
+			device_type = "cpu";
+			compatible = "qcom,kryo";
+				compatible = "arm,arch-cache";
+		CPU4: cpu@400 {
+			device_type = "cpu";
+			compatible = "qcom,kryo";
+				compatible = "arm,arch-cache";
+		CPU5: cpu@500 {
+			device_type = "cpu";
+			compatible = "qcom,kryo";
+				compatible = "arm,arch-cache";
+		CPU6: cpu@600 {
+			device_type = "cpu";
+			compatible = "qcom,kryo";
+				compatible = "arm,arch-cache";
+		CPU7: cpu@700 {
+			device_type = "cpu";
+			compatible = "qcom,kryo";
+				compatible = "arm,arch-cache";
+			compatible = "arm,idle-state";
+			compatible = "arm,idle-state";
+			compatible = "arm,idle-state";
+			compatible = "arm,idle-state";
+			compatible = "domain-idle-state";
+			compatible = "domain-idle-state";
+		compatible = "simple-bus";
+			compatible = "arm,psci-1.0";
+			compatible = "qcom,bam-v1.7.0";
+			compatible = "qcom,slim-ngd-v1.5.0";
+					compatible = "slim217,221";
+		intc: interrupt-controller@17100000 {
+			compatible = "arm,gic-v3";
+			interrupt-controller;
+				compatible = "arm,gic-v3-its";
+			compatible = "arm,armv8-timer";
+			compatible = "arm,armv7-timer-mem";
+			compatible = "arm,armv8-pmuv3";
+			compatible = "qcom,bcm-voter";
+			compatible = "qcom,bcm-voter";
+			compatible = "qcom,pineapple-clk_virt";
+			compatible = "qcom,pineapple-mc_virt";
+			compatible = "qcom,pineapple-cnoc_cfg";
+			compatible = "qcom,pineapple-cnoc_main";
+			compatible = "qcom,pineapple-system_noc";
+			compatible = "qcom,pineapple-pcie_anoc";
+			compatible = "qcom,pineapple-aggre1_noc";
+			compatible = "qcom,pineapple-aggre2_noc";
+			compatible = "qcom,pineapple-mmss_noc";
+			compatible = "qcom,pineapple-gem_noc";
+			compatible = "qcom,pineapple-nsp_noc";
+			compatible = "qcom,pineapple-lpass_ag_noc";
+			compatible = "qcom,pineapple-lpass_lpiaon_noc";
+			compatible = "qcom,pineapple-lpass_lpicx_noc";
+		pdc: interrupt-controller@b220000 {
+			compatible = "qcom,pineapple-pdc", "qcom,pdc";
+			interrupt-controller;
+			compatible = "qcom,pineapple-pcie-pdc", "qcom,pcie-pdc";
+			compatible = "qcom,pineapple-pinctrl";
+			interrupt-controller;
+			usb_phy_ps: usb_phy_ps {
+				usb3phy_portselect_default: usb3phy_portselect_default {
+						function = "usb_phy";
+				usb3phy_portselect_gpio: usb3phy_portselect_gpio {
+			wcd_usbss_reset_active {
+			wcd_usbss_reset_sleep {
+			compatible = "qcom,show-resume-irqs";
+			compatible = "qcom,dload-mode";
+			compatible = "qcom,minidump";
+			compatible = "qcom,va-minidump";
+			compatible = "qcom,cpu-vendor-hooks";
+			compatible = "qcom,logbuf-vendor-hooks";
+			compatible = "qcom,rpmh-rsc";
+					compatible = "qcom,bcm-voter";
+					compatible = "qcom,pineapple-rpmh-clk";
+					compatible = "qcom,dcvs-fp";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-arc-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+					compatible = "qcom,rpmh-vrm-regulator";
+			compatible = "qcom,rpmh-rsc";
+					compatible = "qcom,bcm-voter";
+					compatible = "qcom,bcm-voter";
+					compatible = "qcom,bcm-voter";
+			compatible = "qcom,rpmh-rsc";
+					compatible = "qcom,bcm-voter";
+					compatible = "qcom,sde-rsc-rpmh";
+			compatible = "qcom,cam-crm";
+			compatible = "qcom,pcie-crm";
+			compatible = "qcom,msm-sps-4k";
+			compatible = "qcom,msm-imem";
+				compatible = "qcom,msm-imem-mem_dump_table";
+				compatible = "qcom,msm-imem-dload-type";
+				compatible = "qcom,msm-imem-boot_stats";
+				compatible = "qcom,msm-imem-kaslr_offset";
+				compatible = "qcom,pil-reloc-info";
+				compatible = "qcom,msm-imem-pil-disable-timeout";
+				compatible = "qcom,msm-imem-diag-dload";
+				compatible = "qcom,msm-imem-mss-dsm";
+				compatible = "qcom,msm-imem-gpu-dump-skip";
+			compatible = "qcom,pineapple-spss-pas";
+			compatible = "qcom,spcom";
+			compatible = "qcom,spss-utils";
+			compatible = "qcom,lpm-cluster-dev";
+			compatible = "qcom,memshare";
+				compatible = "qcom,memshare-peripheral";
+				compatible = "qcom,memshare-peripheral";
+				compatible = "qcom,memshare-peripheral";
+				compatible = "qcom,memshare-peripheral";
+				compatible = "qcom,memshare-peripheral";
+				compatible = "fixed-clock";
+				compatible = "fixed-clock";
+				compatible = "fixed-clock";
+				compatible = "fixed-clock";
+				compatible = "fixed-clock";
+			ufs_phy_rx_symbol_0_clk: ufs_phy_rx_symbol_0_clk {
+				compatible = "fixed-clock";
+				clock-output-names = "ufs_phy_rx_symbol_0_clk";
+			ufs_phy_rx_symbol_1_clk: ufs_phy_rx_symbol_1_clk {
+				compatible = "fixed-clock";
+				clock-output-names = "ufs_phy_rx_symbol_1_clk";
+			ufs_phy_tx_symbol_0_clk: ufs_phy_tx_symbol_0_clk {
+				compatible = "fixed-clock";
+				clock-output-names = "ufs_phy_tx_symbol_0_clk";
+			usb3_phy_wrapper_gcc_usb30_pipe_clk: usb3_phy_wrapper_gcc_usb30_pipe_clk {
+				compatible = "fixed-clock";
+				clock-output-names = "usb3_phy_wrapper_gcc_usb30_pipe_clk";
+			compatible = "qcom,cpuss-sleep-stats";
+			compatible = "qcom,rpmh-stats-v4";
+			compatible = "syscon";
+			compatible = "qcom,pineapple-camcc-v2", "syscon";
+			compatible = "qcom,pineapple-dispcc", "syscon";
+			compatible = "qcom,pineapple-gcc", "syscon";
+			clock-names = "bi_tcxo", "bi_tcxo_ao", "pcie_0_pipe_clk", "pcie_1_phy_aux_clk", "pcie_1_pipe_clk", "sleep_clk", "ufs_phy_rx_symbol_0_clk", "ufs_phy_rx_symbol_1_clk", "ufs_phy_tx_symbol_0_clk", "usb3_phy_wrapper_gcc_usb30_pipe_clk";
+		gpucc: clock-controller@3d90000 {
+			compatible = "qcom,pineapple-gpucc", "syscon";
+			compatible = "qcom,pineapple-tcsrcc", "syscon";
+			compatible = "qcom,pineapple-videocc-v2", "syscon";
+			compatible = "syscon";
+			compatible = "syscon";
+			compatible = "qcom,pineapple-debugcc";
+			qcom,gpucc = <0x4d>;
+			compatible = "qcom,cpufreq-epss";
+			compatible = "qcom,cpufreq-hw-epss-debug";
+			compatible = "operating-points-v2";
+			compatible = "qcom,sdhci-msm-v5";
+		ufsphy_mem: ufsphy_mem@1d80000 {
+			compatible = "qcom,ufs-phy-qmp-v4-pineapple";
+		ufshc_mem: ufshc@1d84000 {
+			compatible = "qcom,ufshc";
+			reg-names = "ufs_mem", "ufs_ice", "ufs_ice_hwkm", "mcq_sqd", "mcq_vs";
+			phy-names = "ufsphy";
+			interconnect-names = "ufs-ddr", "cpu-ufs";
+			qcom,ufs-bus-bw,name = "ufshc_mem";
+			qcom,ufs-bus-bw,num-cases = <0x1e>;
+			qcom,ufs-bus-bw,num-paths = <0x02>;
+			qcom,ufs-bus-bw,vectors-KBps = <0x00 0x00 0x00 0x00 0x39a 0x00 0x3e8 0x00 0x734 0x00 0x3e8 0x00 0xe68 0x00 0x3e8 0x00 0x1cd0 0x00 0x3e8 0x00 0x39a0 0x00 0x3e8 0x00 0x734 0x00 0x3e8 0x00 0xe68 0x00 0x3e8 0x00 0x1cd0 0x00 0x3e8 0x00 0x39a0 0x00 0x3e8 0x00 0x7340 0x00 0x3e8 0x00 0x1f334 0x00 0x3e8 0x00 0x3e667 0x00 0x3e8 0x00 0x16c666 0x00 0x19000 0x00 0x2c7b80 0x00 0x32000 0x00 0x3e667 0x00 0x3e8 0x00 0x7cccd 0x00 0x3e8 0x00 0x16c666 0x00 0x32000 0x00 0x2c7b80 0x00 0x64000 0x00 0x247ae 0x00 0x3e8 0x00 0x48ccd 0x00 0x3e8 0x00 0x16c666 0x00 0x19000 0x00 0x2c7b80 0x00 0x32000 0x00 0x48ccd 0x00 0x3e8 0x00 0x9199a 0x00 0x3e8 0x00 0x16c666 0x00 0x32000 0x64000 0x2c7b80 0x00 0x64000 0x64000 0x591000 0x00 0xc8000 0x00 0x591000 0x00 0xc8000 0x00 0x74a000 0x00 0xc8000 0x00>;
+			compatible = "qcom,sharedmem-uio";
+			gpuss-0 {
+					gpu0_tj_cfg: tj_cfg {
+					gpu0_cdev {
+			gpuss-1 {
+					gpu1_tj_cfg: tj_cfg {
+					gpu1_cdev {
+			gpuss-2 {
+					gpu2_tj_cfg: tj_cfg {
+					gpu2_cdev {
+			gpuss-3 {
+					gpu3_tj_cfg: tj_cfg {
+					gpu3_cdev {
+			gpuss-4 {
+					gpu4_tj_cfg: tj_cfg {
+					gpu4_cdev {
+			gpuss-5 {
+					gpu5_tj_cfg: tj_cfg {
+					gpu5_cdev {
+			gpuss-6 {
+					gpu6_tj_cfg: tj_cfg {
+					gpu6_cdev {
+			gpuss-7 {
+					gpu7_tj_cfg: tj_cfg {
+					gpu7_cdev {
+					vph_gpu0 {
+					vph_gpu1 {
+					vph_gpu2 {
+					lbat_gpu0 {
+					lbat_gpu1 {
+					lbat_gpu2 {
+					pm8550vs_d_gpu {
+					display-test-config1 {
+					display-test-config2 {
+					display-test-config3 {
+					display-test-config4 {
+					gpu_cdev {
+					display_cdev1 {
+					display_cdev2 {
+					display_cdev3 {
+					display_cdev4 {
+					gpu_dump_skip {
+			display_therm {
+			compatible = "qcom,spmi-pmic-arb";
+			interrupt-controller;
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,pm8550-gpio";
+					interrupt-controller;
+					display_therm {
+						display_therm_default {
+					display_panel_avdd_default {
+					compatible = "qcom,pwm-lpg";
+					compatible = "qcom,pwm-lpg";
+					compatible = "qcom,tri-led";
+					compatible = "qcom,bcl-v5";
+					compatible = "qcom,pm8350c-flash-led";
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,pm8550b-gpio";
+					interrupt-controller;
+					compatible = "qcom,hv-haptics";
+					compatible = "qcom,bcl-v5";
+					compatible = "qcom,msm-bcl-soc";
+				qcom,eusb2-repeater@fd00 {
+					compatible = "qcom,pmic-eusb2-repeater";
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,pm8550ve-gpio";
+					interrupt-controller;
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,pm8550vs-gpio";
+					interrupt-controller;
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,pm8550vs-gpio";
+					interrupt-controller;
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,pm8550vs-gpio";
+					interrupt-controller;
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,pm8550vs-gpio";
+					interrupt-controller;
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					compatible = "qcom,spmi-sdam";
+					usb-mode@50 {
+					compatible = "qcom,pm8998-pon";
+						compatible = "qcom,pmk8350-pwrkey";
+						compatible = "qcom,pmk8350-resin";
+						compatible = "qcom,pmk8350-pwrkey-resin-bark";
+						compatible = "qcom,pmk8350-pwrkey-bark";
+					compatible = "qcom,pmk8550-gpio";
+					interrupt-controller;
+					compatible = "qcom,pwm-lpg";
+					compatible = "qcom,pwm-lpg";
+					compatible = "qcom,pmk8350-rtc";
+					compatible = "qcom,spmi-adc5-gen3";
+					pm8550b_usb_therm {
+						label = "pm8550b_usb_therm";
+					pm8550_display_therm {
+						label = "pm8550_display_therm";
+				compatible = "qcom,spmi-pmic";
+					compatible = "qcom,spmi-temp-alarm";
+					compatible = "qcom,pmr735d-gpio";
+					interrupt-controller;
+			compatible = "qcom,spmi-pmic-arb";
+			interrupt-controller;
+			compatible = "qcom,spmi-pmic-arb-debug";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+				compatible = "qcom,spmi-pmic";
+			compatible = "syscon";
+			compatible = "qcom,tcsr-mutex";
+			compatible = "syscon";
+			compatible = "qcom,tz-log";
+			compatible = "qcom,qseecom";
+			compatible = "qcom,qcedev";
+				compatible = "qcom,qcedev,context-bank";
+				compatible = "qcom,qcedev,context-bank";
+			compatible = "qcom,msm-rng";
+			compatible = "qcom,mpm2-sleep-counter";
+			compatible = "qcom,pineapple-llcc", "qcom,llcc-v50";
+				compatible = "qcom,llcc-perfmon";
+			compatible = "qcom,msm-eud";
+			compatible = "qcom,ipcc";
+			interrupt-controller;
+			compatible = "qcom,adsp-sleepmon";
+			compatible = "qcom,aoss-qmp";
+			compatible = "qcom,qmp-mbox";
+			compatible = "qcom,qmp-mbox";
+			compatible = "qcom,tmecom-qmp-client";
+			compatible = "qcom,smp2p";
+				interrupt-controller;
+				interrupt-controller;
+				interrupt-controller;
+			compatible = "qcom,smp2p";
+				interrupt-controller;
+				interrupt-controller;
+			compatible = "qcom,smp2p";
+				interrupt-controller;
+				interrupt-controller;
+			compatible = "qcom,smp2p-sleepstate";
+			compatible = "qcom,glinkpkt";
+			compatible = "qcom,glink";
+			compatible = "qcom,qsee-ipc-irq-bridge";
+			compatible = "qcom,sys-pm-violators", "qcom,sys-pm-pineapple";
+			compatible = "qcom,core-hang-detect";
+			compatible = "qcom,pineapple-adsp-pas";
+					compatible = "qcom,msm-fastrpc-rpmsg";
+					compatible = "qcom,gpr";
+						compatible = "qcom,spf_core";
+						compatible = "qcom,audio-pkt";
+						compatible = "qcom,audio_prm";
+			compatible = "qcom,pineapple-modem-pas";
+			compatible = "qcom,pineapple-cdsp-pas";
+					compatible = "qcom,msm-cdsprm-rpmsg";
+						compatible = "qcom,msm-cdsp-rm";
+					compatible = "qcom,msm-fastrpc-rpmsg";
+			compatible = "qcom,gic-intr-routing";
+			compatible = "qcom,secure-buffer";
+			compatible = "qcom,mem-buf";
+			compatible = "qcom,hdcp";
+			compatible = "qcom,mem-buf-msgq";
+			compatible = "smmu-proxy-sender";
+			compatible = "qcom,tlmm-vm-mem-access";
+			compatible = "qcom,tlmm-vm-test";
+			compatible = "qcom,cpusys-vm-shmem-access";
+			compatible = "qcom,gh-rm-booster";
+			compatible = "qcom,gh-secure-vm-loader";
+			compatible = "qcom,gh-secure-vm-loader";
+			compatible = "qcom,gh-secure-vm-loader";
+			compatible = "qcom,cdsp-loader";
+			compatible = "qcom,msm-adsprpc-mem-region";
+			compatible = "qcom,gh-dbl";
+			compatible = "qcom,gh-dbl";
+			compatible = "qcom,pmic-glink";
+				compatible = "qcom,battery-charger";
+				compatible = "qcom,ucsi-glink";
+				compatible = "qcom,altmode-glink";
+				compatible = "xiaomi,charger_partition";
+			compatible = "qcom,pmic-glink";
+				compatible = "qcom,battery-debug";
+				compatible = "qcom,charger-ulog-glink";
+				compatible = "qcom,pmic-glink-debug";
+						compatible = "qcom,spmi-pmic";
+						compatible = "qcom,i2c-pmic";
+						compatible = "qcom,i2c-pmic";
+						compatible = "qcom,i2c-pmic";
+				compatible = "qcom,glink-adc";
+			compatible = "qcom,gh-msgq-test";
+			compatible = "qcom,gh-msgq-test";
+			compatible = "qcom,gh-qtmr";
+		msm_gpu: qcom,kgsl-3d0@3d00000 {
+			interconnect-names = "gpu_icc_path";
+			qcom,tzone-names = "gpuss-0", "gpuss-1", "gpuss-2", "gpuss-3", "gpuss-4", "gpuss-5", "gpuss-6", "gpuss-7";
+			qcom,gpu-qdss-stm = <0x161c0000 0x40000>;
+			qcom,gpu-model = "Adreno750v2";
+			clock-names = "gcc_gpu_memnoc_gfx", "gcc_gpu_snoc_dvm_gfx", "gpu_cc_ahb", "apb_pclk";
+			compatible = "qcom,adreno-gpu-gen7-9-1", "qcom,kgsl-3d0";
+			qcom,gpu-mempools {
+				compatible = "qcom,gpu-mempools";
+				qcom,gpu-mempool@0 {
+				qcom,gpu-mempool@1 {
+				qcom,gpu-mempool@2 {
+				qcom,gpu-mempool@3 {
+				qcom,gpu-mempool@4 {
+				qcom,gpu-mempool@5 {
+			qcom,gpu-pwrlevel-bins {
+				compatible = "qcom,gpu-pwrlevels-bins";
+				qcom,gpu-pwrlevels-0 {
+					qcom,gpu-pwrlevel@0 {
+						qcom,gpu-freq = <0x35d2afc0>;
+					qcom,gpu-pwrlevel@1 {
+						qcom,gpu-freq = <0x31b5d480>;
+					qcom,gpu-pwrlevel@2 {
+						qcom,gpu-freq = <0x2de54480>;
+					qcom,gpu-pwrlevel@3 {
+						qcom,gpu-freq = <0x2aea5400>;
+					qcom,gpu-pwrlevel@4 {
+						qcom,gpu-freq = <0x2887fa00>;
+					qcom,gpu-pwrlevel@5 {
+						qcom,gpu-freq = <0x257dc740>;
+					qcom,gpu-pwrlevel@6 {
+						qcom,gpu-freq = <0x22739480>;
+					qcom,gpu-pwrlevel@7 {
+						qcom,gpu-freq = <0x1dcd6500>;
+					qcom,gpu-pwrlevel@8 {
+						qcom,gpu-freq = <0x19273580>;
+					qcom,gpu-pwrlevel@9 {
+						qcom,gpu-freq = <0x15d0b780>;
+					qcom,gpu-pwrlevel@10 {
+						qcom,gpu-freq = <0x127a3980>;
+					qcom,gpu-pwrlevel@11 {
+						qcom,gpu-freq = <0xdc4c7c0>;
+				qcom,gpu-pwrlevels-1 {
+					qcom,gpu-pwrlevel@0 {
+						qcom,gpu-freq = <0x3b9aca00>;
+					qcom,gpu-pwrlevel@1 {
+						qcom,gpu-freq = <0x389fd980>;
+					qcom,gpu-pwrlevel@2 {
+						qcom,gpu-freq = <0x35d2afc0>;
+					qcom,gpu-pwrlevel@3 {
+						qcom,gpu-freq = <0x31b5d480>;
+					qcom,gpu-pwrlevel@4 {
+						qcom,gpu-freq = <0x2de54480>;
+					qcom,gpu-pwrlevel@5 {
+						qcom,gpu-freq = <0x2aea5400>;
+					qcom,gpu-pwrlevel@6 {
+						qcom,gpu-freq = <0x2887fa00>;
+					qcom,gpu-pwrlevel@7 {
+						qcom,gpu-freq = <0x257dc740>;
+					qcom,gpu-pwrlevel@8 {
+						qcom,gpu-freq = <0x22739480>;
+					qcom,gpu-pwrlevel@9 {
+						qcom,gpu-freq = <0x1dcd6500>;
+					qcom,gpu-pwrlevel@10 {
+						qcom,gpu-freq = <0x19273580>;
+					qcom,gpu-pwrlevel@11 {
+						qcom,gpu-freq = <0x15d0b780>;
+					qcom,gpu-pwrlevel@12 {
+						qcom,gpu-freq = <0x127a3980>;
+					qcom,gpu-pwrlevel@13 {
+						qcom,gpu-freq = <0xdc4c7c0>;
+				qcom,gpu-pwrlevels-2 {
+					qcom,gpu-pwrlevel@0 {
+						qcom,gpu-freq = <0x2aea5400>;
+					qcom,gpu-pwrlevel@1 {
+						qcom,gpu-freq = <0x2887fa00>;
+					qcom,gpu-pwrlevel@2 {
+						qcom,gpu-freq = <0x257dc740>;
+					qcom,gpu-pwrlevel@3 {
+						qcom,gpu-freq = <0x22739480>;
+					qcom,gpu-pwrlevel@4 {
+						qcom,gpu-freq = <0x1dcd6500>;
+					qcom,gpu-pwrlevel@5 {
+						qcom,gpu-freq = <0x19273580>;
+					qcom,gpu-pwrlevel@6 {
+						qcom,gpu-freq = <0x15d0b780>;
+					qcom,gpu-pwrlevel@7 {
+						qcom,gpu-freq = <0x127a3980>;
+					qcom,gpu-pwrlevel@8 {
+						qcom,gpu-freq = <0xdc4c7c0>;
+				qcom,gpu-pwrlevels-3 {
+					qcom,gpu-pwrlevel@0 {
+						qcom,gpu-freq = <0x35d2afc0>;
+					qcom,gpu-pwrlevel@1 {
+						qcom,gpu-freq = <0x31b5d480>;
+					qcom,gpu-pwrlevel@2 {
+						qcom,gpu-freq = <0x2de54480>;
+					qcom,gpu-pwrlevel@3 {
+						qcom,gpu-freq = <0x2aea5400>;
+					qcom,gpu-pwrlevel@4 {
+						qcom,gpu-freq = <0x2887fa00>;
+					qcom,gpu-pwrlevel@5 {
+						qcom,gpu-freq = <0x257dc740>;
+					qcom,gpu-pwrlevel@6 {
+						qcom,gpu-freq = <0x22739480>;
+					qcom,gpu-pwrlevel@7 {
+						qcom,gpu-freq = <0x1dcd6500>;
+					qcom,gpu-pwrlevel@8 {
+						qcom,gpu-freq = <0x19273580>;
+					qcom,gpu-pwrlevel@9 {
+						qcom,gpu-freq = <0x15d0b780>;
+					qcom,gpu-pwrlevel@10 {
+						qcom,gpu-freq = <0x127a3980>;
+					qcom,gpu-pwrlevel@11 {
+						qcom,gpu-freq = <0xdc4c7c0>;
+			compatible = "mmio-sram";
+				compatible = "arm,scmi-shmem";
+			compatible = "qcom,cpucp";
+			compatible = "arm,scmi";
+			compatible = "qcom,cpucp-log";
+			compatible = "qcom,c1dcvs-v2";
+			compatible = "qcom,mpam";
+			compatible = "qcom,dynpf";
+			compatible = "qcom,cpufreq-stats-v2";
+			compatible = "qcom,llcc-pmu-ver2";
+			compatible = "qcom,pmu";
+			compatible = "qcom,dcvs";
+				compatible = "qcom,dcvs-hw";
+					compatible = "qcom,dcvs-path";
+				compatible = "qcom,dcvs-hw";
+					compatible = "qcom,dcvs-path";
+					compatible = "qcom,dcvs-path";
+				compatible = "qcom,dcvs-hw";
+					compatible = "qcom,dcvs-path";
+					compatible = "qcom,dcvs-path";
+				compatible = "qcom,dcvs-hw";
+					compatible = "qcom,dcvs-path";
+			compatible = "qcom,memlat";
+				compatible = "qcom,memlat-grp";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+				compatible = "qcom,memlat-grp";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+				compatible = "qcom,memlat-grp";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+				compatible = "qcom,memlat-grp";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+					compatible = "qcom,memlat-mon";
+			compatible = "qcom,bwmon4";
+			compatible = "qcom,bwmon5";
+			compatible = "google,debug-kinfo";
+			compatible = "qcom,dmesg-dump";
+			compatible = "qcom,qrtr-mhi";
+			compatible = "qcom,qrtr-gunyah";
+			compatible = "qcom,qrtr-gunyah";
+			compatible = "qcom,system-health-monitor";
+			compatible = "qcom,gh-panic-notifier";
+			compatible = "qcom,qfprom";
+			gpu_speed_bin: gpu_speed_bin@9b {
+			compatible = "qcom,ipcc-self-ping";
+			compatible = "qcom,ipcc-self-ping";
+			compatible = "qcom,ipcc-self-ping";
+			compatible = "qcom,ipcc-self-ping";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "syscon";
+			compatible = "syscon";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+		gcc_ufs_mem_phy_gdsc: qcom,gdsc@19e000 {
+			compatible = "qcom,gdsc";
+			regulator-name = "gcc_ufs_mem_phy_gdsc";
+		gcc_ufs_phy_gdsc: qcom,gdsc@177004 {
+			compatible = "qcom,gdsc";
+			regulator-name = "gcc_ufs_phy_gdsc";
+		gcc_usb30_prim_gdsc: qcom,gdsc@139004 {
+			compatible = "qcom,gdsc";
+			regulator-name = "gcc_usb30_prim_gdsc";
+		gcc_usb3_phy_gdsc: qcom,gdsc@150018 {
+			compatible = "qcom,gdsc";
+			regulator-name = "gcc_usb3_phy_gdsc";
+		gcc_usb30_sec_gdsc: qcom,gdsc@1a5004 {
+			compatible = "qcom,gdsc";
+			regulator-name = "gcc_usb30_sec_gdsc";
+		gcc_usb3_sec_phy_gdsc: qcom,gdsc@1a600c {
+			compatible = "qcom,gdsc";
+			regulator-name = "gcc_usb3_sec_phy_gdsc";
+		gpu_cc_cx_gdsc_hw_ctrl: syscon@3d99168 {
+			compatible = "syscon";
+		gpu_cc_cx_gdsc: qcom,gdsc@3d99108 {
+			compatible = "qcom,gdsc";
+			regulator-name = "gpu_cc_cx_gdsc";
+		gpu_cc_gx_domain_addr: syscon@3d99504 {
+			compatible = "syscon";
+		gpu_cc_gx_sw_reset: syscon@3d99058 {
+			compatible = "syscon";
+		gpu_cc_gx_acd_reset: syscon@3d99358 {
+			compatible = "syscon";
+		gpu_cc_gx_acd_iroot_reset: syscon@3d9958c {
+			compatible = "syscon";
+		gpu_cc_gx_gdsc: qcom,gdsc@3d9905c {
+			compatible = "qcom,gdsc";
+			regulator-name = "gpu_cc_gx_gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,gdsc";
+			compatible = "qcom,qsmmu-v500", "qcom,adreno-smmu";
+			clock-names = "gpu_cc_hlos1_vote_gpu_smmu", "gcc_gpu_memnoc_gfx", "gcc_gpu_snoc_dvm_gfx", "gpu_cc_ahb";
+			gpu_qtb: gpu_qtb@3de8000 {
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+			compatible = "qcom,qsmmu-v500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+			compatible = "qcom,qsmmu-v500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+				compatible = "qcom,qsmmuv500-tbu", "qcom,qtb500";
+			compatible = "qcom,iommu-dma";
+			compatible = "qcom,iommu-debug-test";
+				compatible = "qcom,iommu-debug-usecase";
+				compatible = "qcom,iommu-debug-usecase";
+				compatible = "qcom,iommu-debug-usecase";
+				compatible = "qcom,iommu-debug-usecase";
+				compatible = "qcom,iommu-debug-usecase";
+				compatible = "qcom,iommu-debug-usecase";
+				compatible = "qcom,iommu-debug-usecase";
+			compatible = "qcom,dcc-v2";
+			compatible = "qcom,mem-dump";
+			scandump_gpu {
+			compatible = "qcom,dma-heaps";
+			qcom,display {
+				qcom,dma-heap-name = "qcom,display";
+			compatible = "qcom,gpi-dma";
+			compatible = "qcom,geni-se-qup";
+				compatible = "qcom,i2c-geni";
+					compatible = "qcom,sn-nci";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,geni-i3c";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,i2c-geni";
+				wcd_usbss: wcd939x_i2c@e {
+					compatible = "qcom,wcd939x-i2c";
+					vdd-usb-cp-supply = <0x123>;
+					interrupt-names = "usb_wcd";
+					nvmem-cell-names = "usb_mode";
+					pinctrl-names = "usbss_active", "usbss_sleep";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+					compatible = "xiaomi,manet-spi";
+				compatible = "qcom,geni-i3c";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+					compatible = "ir-spi";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+			compatible = "qcom,gpi-dma";
+			compatible = "qcom,geni-se-qup";
+				compatible = "qcom,i2c-geni";
+					compatible = "cirrus,cs35l43";
+					compatible = "cirrus,cs35l43";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,geni-i3c";
+				compatible = "qcom,i2c-geni";
+					compatible = "qcom,cam-i2c-eeprom";
+					compatible = "qcom,cam-i2c-sensor";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,geni-i3c";
+				compatible = "qcom,geni-i3c";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,spi-geni";
+				compatible = "qcom,q2spi-msm-geni";
+				compatible = "qcom,msm-geni-serial-hs";
+				compatible = "qcom,geni-debug-uart";
+			compatible = "qcom,geni-se-qup";
+				compatible = "qcom,i2c-geni";
+					compatible = "onsemi,fan53870";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,i2c-geni";
+				compatible = "qcom,i2c-geni";
+		usb0: ssusb@a600000 {
+			compatible = "qcom,dwc-usb3-msm";
+			qcom,use-eusb2-phy;
+			interconnect-names = "usb-ddr", "usb-ipa", "ddr-usb";
+			usb-role-switch;
+			qcom,wcd_usbss = <0x422>;
+				compatible = "snps,dwc3";
+				usb-phy = <0x1c1 0x1c2>;
+				snps,usb2-lpm-disable;
+				snps,usb2-gadget-lpm-disable;
+				usb-role-switch;
+		eusb2_phy0: hsphy@88e3000 {
+			compatible = "qcom,usb-snps-eusb2-phy";
+			reg-names = "eusb2_phy_base", "eud_enable_reg", "eud_detect_reg";
+			usb-repeater = <0x62f>;
+		usb_nop_phy: usb_nop_phy {
+			compatible = "usb-nop-xceiv";
+		usb_qmp_dp_phy: ssphy@88e8000 {
+			compatible = "qcom,usb-ssphy-qmp-dp-combo";
+			usb3_dp_phy_gdsc-supply = <0xf1>;
+		usb_audio_qmi_dev {
+			compatible = "qcom,usb-audio-qmi-dev";
+			qcom,usb-audio-stream-id = <0x0b>;
+			qcom,usb-audio-intr-num = <0x02>;
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-remote-etm";
+			compatible = "qcom,coresight-dummy";
+			compatible = "qcom,coresight-dummy";
+			compatible = "qcom,coresight-dummy";
+			compatible = "arm,coresight-static-funnel";
+			compatible = "arm,coresight-static-funnel";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			coresight-name = "coresight-tpdm-gpu";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-dummy";
+			compatible = "qcom,coresight-dummy";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+		tpdm_ufs: tpdm@10c23000 {
+			compatible = "arm,primecell";
+			coresight-name = "coresight-tpdm-ufs";
+					tpdm_ufs_out_tpda_dl_south: endpoint {
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-dummy";
+			compatible = "qcom,coresight-dummy";
+			compatible = "arm,primecell", "qcom,coresight-traceNoc";
+			compatible = "arm,coresight-static-funnel";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-dummy";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-remote-etm";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+					tpda_dl_south_in_tpdm_ufs: endpoint {
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-remote-etm";
+			compatible = "qcom,coresight-remote-etm";
+			compatible = "qcom,coresight-dummy";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-dummy";
+			compatible = "qcom,coresight-secure-etr";
+			compatible = "arm,primecell";
+			qcom,sw-usb;
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-csr";
+			compatible = "qcom,coresight-csr";
+			compatible = "arm,embedded-trace-extension";
+			compatible = "arm,embedded-trace-extension";
+			compatible = "arm,embedded-trace-extension";
+			compatible = "arm,embedded-trace-extension";
+			compatible = "arm,embedded-trace-extension";
+			compatible = "arm,embedded-trace-extension";
+			compatible = "arm,embedded-trace-extension";
+			compatible = "arm,embedded-trace-extension";
+			compatible = "arm,coresight-static-funnel";
+			compatible = "arm,primecell";
+			compatible = "qcom,coresight-dummy";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+		gpu_isdb_cti: cti@10961000 {
+			compatible = "arm,coresight-cti", "arm,primecell";
+			coresight-name = "coresight-cti-gpu_isdb_cti";
+		gpu_cortex_m3: cti@10962000 {
+			compatible = "arm,coresight-cti", "arm,primecell";
+			coresight-name = "coresight-cti-gpu_cortex_m3";
+		gpu_dl: cti@10901000 {
+			compatible = "arm,coresight-cti", "arm,primecell";
+			coresight-name = "coresight-cti-gpu_dl";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,coresight-cti", "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "arm,primecell";
+			compatible = "qcom,pci-msm";
+			device_type = "pci";
+			compatible = "qcom,pci-msi";
+			compatible = "qcom,pci-msm";
+			device_type = "pci";
+			compatible = "qcom,pci-msi";
+			compatible = "qcom,smp2p-interrupt-rdbg-2-out";
+			compatible = "qcom,smp2p-interrupt-rdbg-2-in";
+			compatible = "qcom,smp2p-interrupt-rdbg-5-out";
+			compatible = "qcom,smp2p-interrupt-rdbg-5-in";
+			compatible = "qcom,tsens-v2";
+			compatible = "qcom,tsens-v2";
+			compatible = "qcom,tsens-v2";
+			compatible = "qcom,thermal-pause";
+			compatible = "qcom,cpu-hotplug";
+			compatible = "qcom,cc-cooling-devices";
+			compatible = "qcom,ddr-cooling-device";
+			compatible = "qcom,msm-hw-limits";
+			compatible = "qcom,qmi-cooling-devices";
+			compatible = "qcom,userspace-cooling-devices";
+			display_fps: display-fps {
+			compatible = "qcom,cpufreq-cdev";
+			compatible = "qcom,devfreq-cdev";
+			compatible = "qcom,limits-stat";
+			qcom,limits-stat-sensor-names = "aoss-0", "cpuss-0", "cpuss-1", "cpuss-2", "cpuss-3", "cpu-2-0-0", "cpu-2-0-1", "cpu-2-1-0", "cpu-2-1-1", "cpu-2-2-0", "cpu-2-2-1", "cpu-1-0-0", "cpu-1-0-1", "cpu-1-1-0", "cpu-1-1-1", "aoss-1", "cpu-1-2-0", "cpu-1-2-1", "cpu-1-2-2", "cpu-0-0-0", "cpu-0-1-0", "nsphvx-0", "nsphvx-1", "nsphmx-0", "nsphmx-1", "nsphmx-2", "nsphmx-3", "video", "ddr", "camera-0", "camera-1", "aoss-2", "gpuss-0", "gpuss-1", "gpuss-2", "gpuss-3", "gpuss-4", "gpuss-5", "gpuss-6", "gpuss-7", "mdmss-0", "mdmss-1", "mdmss-2", "mdmss-3", "pm8550b-ibat-lvl0", "vbat";
+			compatible = "qcom,qmi-sensors";
+			compatible = "qcom,msm-mmrm-test", "qcom,pineapple-mmrm-test";
+			compatible = "qcom,msm-mmrm", "qcom,pineapple-mmrm";
+			compatible = "qcom,cam-req-mgr";
+			compatible = "qcom,cam-sync";
+			compatible = "qcom,csiphy-v2.2.0", "qcom,csiphy";
+			compatible = "qcom,csiphy-v2.2.0", "qcom,csiphy";
+			compatible = "qcom,csiphy-v2.2.0-n11u", "qcom,csiphy";
+			compatible = "qcom,csiphy-v2.2.0", "qcom,csiphy";
+			compatible = "qcom,csiphy-v2.2.0-n11u", "qcom,csiphy";
+			compatible = "qcom,csiphy-v2.2.0", "qcom,csiphy";
+			compatible = "qcom,cci", "simple-bus";
+				compatible = "qcom,actuator";
+				compatible = "qcom,eeprom";
+				compatible = "qcom,cam-sensor";
+				compatible = "qcom,eeprom";
+				compatible = "qcom,cam-sensor";
+			compatible = "qcom,cci", "simple-bus";
+				compatible = "qcom,actuator";
+				compatible = "qcom,eeprom";
+				compatible = "qcom,cam-sensor";
+			compatible = "qcom,cci", "simple-bus";
+			compatible = "qcom,msm-cam-smmu", "simple-bus";
+				compatible = "qcom,msm-cam-smmu-cb";
+				compatible = "qcom,msm-cam-smmu-cb";
+				compatible = "qcom,msm-cam-smmu-cb";
+				compatible = "qcom,msm-cam-smmu-cb";
+				compatible = "qcom,msm-cam-smmu-cb";
+				compatible = "qcom,msm-cam-smmu-cb";
+			compatible = "qcom,cam-cpas";
+			compatible = "qcom,cam-cdm-intf";
+			compatible = "qcom,cam-rt-cdm2_1";
+			compatible = "qcom,cam-rt-cdm2_1";
+			compatible = "qcom,cam-rt-cdm2_1";
+			compatible = "qcom,cam-rt-cdm2_1";
+			compatible = "qcom,cam-rt-cdm2_1";
+			compatible = "qcom,cam-isp";
+			compatible = "qcom,sfe880";
+			compatible = "qcom,sfe880";
+			compatible = "qcom,sfe880";
+			compatible = "qcom,csid880";
+			compatible = "qcom,vfe880";
+			compatible = "qcom,csid880";
+			compatible = "qcom,vfe880";
+			compatible = "qcom,csid880";
+			compatible = "qcom,vfe880";
+			compatible = "qcom,csid-lite880";
+			compatible = "qcom,vfe-lite880";
+			compatible = "qcom,csid-lite880";
+			compatible = "qcom,vfe-lite880";
+			compatible = "qcom,cam-tpg104";
+			compatible = "qcom,cam-tpg104";
+			compatible = "qcom,cam-tpg104";
+			compatible = "qcom,cam-icp";
+			compatible = "qcom,cam-icp_v2_1";
+			compatible = "qcom,cam-ipe680";
+			compatible = "qcom,cam-bps680";
+			compatible = "qcom,cam-cre";
+			compatible = "qcom,cre";
+			compatible = "qcom,cam-jpeg";
+			compatible = "qcom,cam_jpeg_enc_780";
+			compatible = "qcom,cam_jpeg_dma_780";
+			qcom,sde-max-trusted-vm-displays = <0x01>;
+			qcom,sde-mixer-display-pref = "primary", "primary", "none", "none", "none", "none", "none", "none", "none", "none";
+			qcom,sde-ctl-display-pref = "primary", "none", "none", "none", "none", "none";
+			interrupt-controller;
+			compatible = "qcom,sde-kms";
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x02>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x02>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x02>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x02>;
+				qcom,mdss-dsi-panel-destination = "display_1";
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x00 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x00 0x02 0x01 0x00 0x02>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x00 0x02 0x01 0x00 0x02>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x00 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x01 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x00 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x00 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x01 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01 0x02 0x01 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01 0x02 0x01 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01 0x02 0x01 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01 0x02 0x01 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x01 0x01 0x01 0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x00 0x02>;
+						qcom,display-topology = <0x02 0x00 0x02>;
+						qcom,display-topology = <0x02 0x00 0x02 0x01 0x00 0x02>;
+						qcom,display-topology = <0x02 0x00 0x02>;
+						qcom,display-topology = <0x02 0x00 0x02>;
+						qcom,display-topology = <0x02 0x00 0x02>;
+						qcom,display-topology = <0x02 0x00 0x02>;
+				qcom,mdss-dsi-display-timings {
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+						qcom,display-topology = <0x02 0x02 0x02>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x00 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x00 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x01 0x00 0x01>;
+				qcom,mdss-dsi-display-timings {
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+				qcom,mdss-dsi-display-timings {
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+						qcom,display-topology = <0x02 0x02 0x01>;
+			compatible = "qcom,dsi-ctrl-hw-v2.8";
+			compatible = "qcom,dsi-ctrl-hw-v2.8";
+			compatible = "qcom,dsi-phy-v5.2";
+			compatible = "qcom,dsi-phy-v5.2";
+			compatible = "qcom,msm-ext-disp";
+				compatible = "qcom,msm-ext-disp-audio-codec-rx";
+			compatible = "qcom,msm-hdcp";
+		sde_dp: qcom,dp_display@ae154000 {
+			vdda_usb-0p9-supply = <0x39>;
+			clock-names = "core_aux_clk", "rpmh_cxo_clk", "core_usb_ref_clk_src", "core_usb_pipe_clk", "link_clk", "link_clk_src", "link_parent", "link_iface_clk", "pixel_clk_rcg", "pixel_parent", "pixel1_clk_rcg", "strm0_pixel_clk", "strm1_pixel_clk";
+			reg-names = "dp_ahb", "dp_aux", "dp_link", "dp_p0", "dp_phy", "dp_ln_tx0", "dp_ln_tx1", "dp_pll", "usb3_dp_com", "hdcp_physical", "dp_p1", "gdsc";
+			usb-controller = <0x44b>;
+			usb-phy = <0x1c2>;
+			compatible = "qcom,dp-display";
+					qcom,supply-name = "vdda_usb-0p9";
+			compatible = "qcom,sde-rsc";
+			compatible = "qcom,smmu_sde_unsec";
+			compatible = "qcom,smmu_sde_sec";
+			compatible = "qcom,msm-stub-codec";
+			compatible = "qcom,audio-pkt-core-platform";
+			compatible = "qcom,adsp-loader";
+			compatible = "qcom,adsp-notify";
+			compatible = "qcom,spf-core-platform";
+				compatible = "qcom,msm-audio-ion";
+				compatible = "qcom,msm-audio-ion-cma";
+				compatible = "qcom,lpi-pinctrl";
+				compatible = "qcom,lpass-cdc";
+					compatible = "qcom,lpass-cdc-clk-rsc-mngr";
+					compatible = "qcom,lpass-cdc-va-macro";
+						compatible = "qcom,swr-mstr";
+							compatible = "qcom,wcd939x-slave";
+							compatible = "qcom,swr-dmic";
+							compatible = "qcom,swr-dmic";
+							compatible = "qcom,swr-dmic";
+							compatible = "qcom,swr-dmic";
+					compatible = "qcom,lpass-cdc-tx-macro";
+					compatible = "qcom,lpass-cdc-rx-macro";
+						compatible = "qcom,swr-mstr";
+							compatible = "qcom,pm8550b-swr-haptics";
+							compatible = "qcom,wcd939x-slave";
+					compatible = "qcom,lpass-cdc-wsa-macro";
+						compatible = "qcom,swr-mstr";
+							compatible = "qcom,wsa884x";
+							compatible = "qcom,wsa884x";
+					compatible = "qcom,lpass-cdc-wsa2-macro";
+						compatible = "qcom,swr-mstr";
+							compatible = "qcom,wsa884x_2";
+							compatible = "qcom,wsa884x_2";
+					qcom,usbcss-hs-lin-k-gnd = <0x0d>;
+					qcom,usbcss-hs-lin-k-aud = <0x0d>;
+					qcom,usbcss-hs-r7 = <0x47>;
+					qcom,usbcss-hs-r6 = <0x48>;
+					qcom,usbcss-hs-r4 = <0x2e8>;
+					qcom,usbcss-hs-r3 = <0x5b>;
+					qcom,usbcss-hs-r2 = <0xe83>;
+					qcom,usbcss-hs-rdson = <0x159>;
+					qcom,usbcss-hs-xtalk-config = <0x00>;
+					compatible = "qcom,wcd939x-codec";
+				compatible = "qcom,pineapple-asoc-snd";
+				qcom,msm-mbhc-usbc-audio-supported = <0x01>;
+				qcom,model = "pineapple-mtp-snd-card";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+				compatible = "qcom,msm-cdc-pinctrl";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,msm-cvp", "qcom,pineapple-cvp";
+				compatible = "qcom,msm-cvp,bus";
+				compatible = "qcom,msm-cvp,bus";
+				compatible = "qcom,msm-cvp,context-bank";
+				compatible = "qcom,msm-cvp,context-bank";
+				compatible = "qcom,msm-cvp,context-bank";
+				compatible = "qcom,msm-cvp,context-bank";
+				compatible = "qcom,msm-cvp,context-bank";
+				compatible = "qcom,msm-cvp,mem-cdsp";
+			compatible = "qcom,kgsl-smmu-v2";
+				compatible = "qcom,smmu-kgsl-cb";
+				compatible = "qcom,smmu-kgsl-cb";
+				compatible = "qcom,smmu-kgsl-cb";
+			compatible = "qcom,gen7-gmu";
+		coresight_cx_dgbc: qcom,gpu-coresight-cx {
+			compatible = "qcom,gpu-coresight-cx";
+		coresight_gx_dgbc: qcom,gpu-coresight-gx {
+			compatible = "qcom,gpu-coresight-gx";
+			compatible = "qcom,msm-fastrpc-compute";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+				compatible = "qcom,msm-fastrpc-compute-cb";
+			compatible = "qcom,ubwcp", "simple-bus";
+				compatible = "qcom,ubwcp-context-bank-desc";
+				compatible = "qcom,ubwcp-context-bank-buf";
+			interrupt-controller;
+			compatible = "qcom,ipcc";
+			compatible = "qcom,ipclite";
+			compatible = "qcom,sm8650-vidc-v2";
+				compatible = "qcom,vidc,cb-ns-pxl";
+				compatible = "qcom,vidc,cb-ns";
+				compatible = "qcom,vidc,cb-sec-non-pxl";
+				compatible = "qcom,vidc,cb-sec-bitstream";
+				compatible = "qcom,vidc,cb-sec-pxl";
+			compatible = "qcom,kiwi";
+			compatible = "qcom,msm_gsi";
+			compatible = "qcom,rmnet-ipa3";
+			compatible = "qcom,pil-tz-generic";
+			qcom,ipa-holb-monitor-max-cnt-usb = <0x0a>;
+			compatible = "qcom,ipa";
+				compatible = "qcom,smp2p-map-ipa-1-out";
+				compatible = "qcom,smp2p-map-ipa-1-in";
+				compatible = "qcom,ipa-smmu-ap-cb";
+				compatible = "qcom,ipa-smmu-wlan-cb";
+				compatible = "qcom,ipa-smmu-uc-cb";
+				compatible = "qcom,ipa-smmu-11ad-cb";
+			compatible = "qcom,msm-hw-fence";
+				compatible = "qcom,msm-hw-fence-db";
+				compatible = "qcom,msm-hw-fence-mem";
+		qcom,gpu-dump-skip-cdev {
+			compatible = "qcom,gpu-dump-skip-cdev";
+			compatible = "qcom,reboot-reason";
+			compatible = "qti-regulator-fixed";
+			compatible = "qcom,pmic-pon-log";
+			compatible = "qcom,regulator-ocp-notifier";
+			compatible = "gpio-keys";
+		dump_display_region@816e0000 {
+			compatible = "xiaomi,dump_display";
+			compatible = "xiaomi,mtdoops_pmsg";
+			compatible = "xiaomi-touch";
+			compatible = "xiaomi,xiaomi-wifi";
+			compatible = "goodix,fingerprint";
+			compatible = "qcom,camera-flash";
+			compatible = "qcom,camera-flash";
+			compatible = "qcom,camera-flash";
+			compatible = "regulator-fixed";
+			compatible = "regulator-fixed";
+			compatible = "qcom,cam-res-mgr";
+		qcom,dsi-display-primary {
+			compatible = "qcom,dsi-display";
+		qcom,dsi-display-secondary {
+			compatible = "qcom,dsi-display";
+		qcom,wb-display@1 {
+			label = "wb_display1";
+			compatible = "qcom,wb-display";
+		qcom,wb-display@2 {
+			label = "wb_display2";
+			compatible = "qcom,wb-display";
+		display_gpio_regulator@1 {
+			regulator-name = "display_panel_avdd";
+			compatible = "qti-regulator-fixed";
+		display_panel_vddd {
+			regulator-name = "display_panel_vddd";
+			compatible = "regulator-fixed";
+			compatible = "qcom,cnss-kiwi";
+			compatible = "qcom,msm-cdc-pinctrl";
+			compatible = "qcom,msm-cdc-pinctrl";
+			compatible = "qcom,msm-cdc-pinctrl";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,audio-ref-clk";
+			compatible = "qcom,msm-cdc-pinctrl";
+		compatible = "qcom,gunyah-hypervisor-1.0", "qcom,gunyah-hypervisor", "simple-bus";
+			compatible = "qcom,gh-watchdog";
+			compatible = "qcom,gunyah-vm-id-1.0", "qcom,gunyah-vm-id";
+			compatible = "gunyah-resource-manager", "qcom,resource-manager-1-0", "qcom,resource-manager", "qcom,gunyah-message-queue", "qcom,gunyah-capability";
+		gx_dbgc_out_funnel_gfx = "/soc/qcom,gpu-coresight-gx/out-ports/port/endpoint";
+		coresight_gx_dgbc = "/soc/qcom,gpu-coresight-gx";
+		cx_dbgc_out_funnel_gfx = "/soc/qcom,gpu-coresight-cx/out-ports/port/endpoint";
+		coresight_cx_dgbc = "/soc/qcom,gpu-coresight-cx";
+		sde_dp = "/soc/qcom,dp_display@ae154000";
+		dump_display_mem = "/reserved-memory/dump_display_region@816e0000";
+		non_secure_display_memory = "/reserved-memory/non_secure_display_region";
+		gpu_micro_code_mem = "/reserved-memory/gpu_microcode_region@9b09a000";
+		CPU0 = "/cpus/cpu@0";
+		L2_0 = "/cpus/cpu@0/l2-cache";
+		L3_0 = "/cpus/cpu@0/l2-cache/l3-cache";
+		CPU1 = "/cpus/cpu@100";
+		CPU2 = "/cpus/cpu@200";
+		L2_2 = "/cpus/cpu@200/l2-cache";
+		CPU3 = "/cpus/cpu@300";
+		L2_3 = "/cpus/cpu@300/l2-cache";
+		CPU4 = "/cpus/cpu@400";
+		L2_4 = "/cpus/cpu@400/l2-cache";
+		CPU5 = "/cpus/cpu@500";
+		L2_5 = "/cpus/cpu@500/l2-cache";
+		CPU6 = "/cpus/cpu@600";
+		L2_6 = "/cpus/cpu@600/l2-cache";
+		CPU7 = "/cpus/cpu@700";
+		L2_7 = "/cpus/cpu@700/l2-cache";
+		intc = "/soc/interrupt-controller@17100000";
+		gic_its = "/soc/interrupt-controller@17100000/msi-controller@17140000";
+		pdc = "/soc/interrupt-controller@b220000";
+		usb_phy_ps = "/soc/pinctrl@f000000/usb_phy_ps";
+		usb3phy_portselect_default = "/soc/pinctrl@f000000/usb_phy_ps/usb3phy_portselect_default";
+		usb3phy_portselect_gpio = "/soc/pinctrl@f000000/usb_phy_ps/usb3phy_portselect_gpio";
+		ufs_phy_rx_symbol_0_clk = "/soc/clocks/ufs_phy_rx_symbol_0_clk";
+		ufs_phy_rx_symbol_1_clk = "/soc/clocks/ufs_phy_rx_symbol_1_clk";
+		ufs_phy_tx_symbol_0_clk = "/soc/clocks/ufs_phy_tx_symbol_0_clk";
+		usb3_phy_wrapper_gcc_usb30_pipe_clk = "/soc/clocks/usb3_phy_wrapper_gcc_usb30_pipe_clk";
+		gpucc = "/soc/clock-controller@3d90000";
+		ufsphy_mem = "/soc/ufsphy_mem@1d80000";
+		ufshc_mem = "/soc/ufshc@1d84000";
+		gpu0_tj_cfg = "/soc/thermal-zones/gpuss-0/trips/tj_cfg";
+		gpu1_tj_cfg = "/soc/thermal-zones/gpuss-1/trips/tj_cfg";
+		gpu2_tj_cfg = "/soc/thermal-zones/gpuss-2/trips/tj_cfg";
+		gpu3_tj_cfg = "/soc/thermal-zones/gpuss-3/trips/tj_cfg";
+		gpu4_tj_cfg = "/soc/thermal-zones/gpuss-4/trips/tj_cfg";
+		gpu5_tj_cfg = "/soc/thermal-zones/gpuss-5/trips/tj_cfg";
+		gpu6_tj_cfg = "/soc/thermal-zones/gpuss-6/trips/tj_cfg";
+		gpu7_tj_cfg = "/soc/thermal-zones/gpuss-7/trips/tj_cfg";
+		msm_gpu = "/soc/qcom,kgsl-3d0@3d00000";
+		gpu_speed_bin = "/soc/qfprom@221c2000/gpu_speed_bin@9b";
+		gcc_ufs_mem_phy_gdsc = "/soc/qcom,gdsc@19e000";
+		gcc_ufs_phy_gdsc = "/soc/qcom,gdsc@177004";
+		gcc_usb30_prim_gdsc = "/soc/qcom,gdsc@139004";
+		gcc_usb3_phy_gdsc = "/soc/qcom,gdsc@150018";
+		gcc_usb30_sec_gdsc = "/soc/qcom,gdsc@1a5004";
+		gcc_usb3_sec_phy_gdsc = "/soc/qcom,gdsc@1a600c";
+		gpu_cc_cx_gdsc_hw_ctrl = "/soc/syscon@3d99168";
+		gpu_cc_cx_gdsc = "/soc/qcom,gdsc@3d99108";
+		gpu_cc_gx_domain_addr = "/soc/syscon@3d99504";
+		gpu_cc_gx_sw_reset = "/soc/syscon@3d99058";
+		gpu_cc_gx_acd_reset = "/soc/syscon@3d99358";
+		gpu_cc_gx_acd_iroot_reset = "/soc/syscon@3d9958c";
+		gpu_cc_gx_gdsc = "/soc/qcom,gdsc@3d9905c";
+		gpu_qtb = "/soc/kgsl-smmu@3da0000/gpu_qtb@3de8000";
+		wcd_usbss = "/soc/qcom,qupv3_1_geni_se@ac0000/i2c@a8c000/wcd939x_i2c@e";
+		usb0 = "/soc/ssusb@a600000";
+		eusb2_phy0 = "/soc/hsphy@88e3000";
+		usb_nop_phy = "/soc/usb_nop_phy";
+		usb_qmp_dp_phy = "/soc/ssphy@88e8000";
+		tpdm_ufs = "/soc/tpdm@10c23000";
+		tpdm_ufs_out_tpda_dl_south = "/soc/tpdm@10c23000/out-ports/port/endpoint";
+		tpda_dl_south_in_tpdm_ufs = "/soc/tpda@109c1000/in-ports/port@2/endpoint";
+		gpu_isdb_cti = "/soc/cti@10961000";
+		gpu_cortex_m3 = "/soc/cti@10962000";
+		gpu_dl = "/soc/cti@10901000";
+		display_fps = "/soc/qcom,userspace-cdev/display-fps";

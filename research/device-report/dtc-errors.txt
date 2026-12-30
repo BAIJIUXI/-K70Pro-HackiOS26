@@ -1,0 +1,340 @@
+<stdout>: Warning (reg_format): /soc/remoteproc-spss@1880000/glink-edge:reg: property has invalid length (16 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/sdam@b600/usb-mode@50:reg: property has invalid length (8 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/spf_core:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/audio-pkt:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/q6prm:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/funnel@10c3c000/out-ports/port@0:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/funnel@10c3c000/out-ports/port@1:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/funnel@10c3c000/out-ports/port@2:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/funnel@10c3c000/out-ports/port@3:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/funnel@10c3c000/out-ports/port@4:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/funnel@10c3c000/out-ports/port@5:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/funnel@10c3c000/out-ports/port@6:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/funnel@10c3c000/out-ports/port@7:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/spf_core_platform/lpi_pinctrl@6E80000:reg: property has invalid length (8 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@0:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@1:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@2:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (reg_format): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@3:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+<stdout>: Warning (ranges_format): /soc/remoteproc-spss@1880000:ranges: empty "ranges" property but its #address-cells (2) differs from /soc (1)
+<stdout>: Warning (ranges_format): /soc/mmio-sram@17D09400:ranges: "ranges" property has invalid length (24 bytes) (parent #address-cells == 1, child #address-cells == 2, #size-cells == 2)
+<stdout>: Warning (unit_address_vs_reg): /memory: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /reserved-memory/lost_reg_mem: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /reserved-memory/hwfence-shmem: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /reserved-memory/oem_vm_region@f7c00000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /reserved-memory/ramoops_region: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /reserved-memory/splash_region: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /reserved-memory/demura_region_0: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /reserved-memory/demura_region_1: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/slim@6C40000/ngd@1/btfmslim-driver: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/bcm_voter@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/bcm_voter@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/interconnect@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/interconnect@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@17a00000/drv@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@17a00000/drv@2/channel@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@0/channel@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@0/channel@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@1/channel@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@1/channel@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@2/channel@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@add9000/drv@2/channel@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@af20000/drv@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/rsc@af20000/drv@0/channel@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/remoteproc-spss@1880000/glink-edge: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,cpufreq-hw: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pm8550@1/pwms@e800/lpg@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pm8550@1/pwms@e800/lpg@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pm8550@1/pwms@e800/lpg@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pmk8550_offset_ref: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pmk8550_vref_1p25: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pmk8550_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pmk8550_xo_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_offset_ref: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_vref_1p25: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_vph_pwr: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_offset_ref: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_vref_1p25: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_lite_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_vph_pwr: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_vbat_sns_qbg: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550vs_c_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550vs_d_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550vs_e_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550vs_g_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550ve_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_chg_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_iin_fb: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_ichg_fb: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_msm_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_cam_flash_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_wlan_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_pa_therm0: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_rear_tof_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_usb_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_charger_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550b_quiet_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_display_therm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/vadc@9000/pm8550_pa_therm1: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qseecom@c1700000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/spf_core: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/audio-pkt: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/q6prm: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/trust_ui_vm_virt_be0@11: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/trust_ui_vm_virt_be1@10: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/gh-secure-vm-loader@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/oem_vm_virt_be0@13: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/gh-secure-vm-loader@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/gh-secure-vm-loader@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pmic_glink_log/qcom,glink-adc/smb1502_1_iin: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pmic_glink_log/qcom,glink-adc/smb1502_1_ichg: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pmic_glink_log/qcom,glink-adc/smb1502_1_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pmic_glink_log/qcom,glink-adc/smb1502_2_iin: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pmic_glink_log/qcom,glink-adc/smb1502_2_ichg: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pmic_glink_log/qcom,glink-adc/smb1502_2_die_temp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pmu: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,dcvs/l3: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_2_geni_se@8c0000/i2c@884000/qcom,eeprom1: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_2_geni_se@8c0000/i2c@884000/qcom,cam-sensor1: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_i2c_geni_se@9c0000/i2c@980000/onsemi,ldo@35/on,fan53870@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_i2c_geni_se@9c0000/i2c@980000/onsemi,ldo@35/on,fan53870@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_i2c_geni_se@9c0000/i2c@980000/onsemi,ldo@35/on,fan53870@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_i2c_geni_se@9c0000/i2c@980000/onsemi,ldo@35/on,fan53870@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_i2c_geni_se@9c0000/i2c@980000/onsemi,ldo@35/on,fan53870@4: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_i2c_geni_se@9c0000/i2c@980000/onsemi,ldo@35/on,fan53870@5: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,qupv3_i2c_geni_se@9c0000/i2c@980000/onsemi,ldo@35/on,fan53870@6: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/tpdm@10b30000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/tpdm@10b46000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/funnel@10b50000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/funnel@10b44000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/tpdm@10981000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/tpdm@10982000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/tpdm@10801000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/tpdm@1080d000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/funnel@10b33000: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/funnel@1080c000/in-ports/port@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/replicator@10b06000/out-ports/port@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/replicator@10046000/out-ports/port@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pcie@1c00000/pcie0_rp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pcie@1c00000/pcie0_rp/cnss_pci0: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,pcie@1c08000/pcie1_rp: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,sde-sspp-vig-blocks/vcm@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,sde-sspp-vig-blocks/vcm@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,sde-sspp-dma-blocks/dgm@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,sde-sspp-dma-blocks/dgm@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_4k_dsc_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_4k_dsc_video/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qhd_plus_dsc_video/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qsync_wqhd_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qsync_wqhd_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qsync_wqhd_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qsync_wqhd_cmd/qcom,mdss-dsi-display-timings/timing@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qsync_wqhd_cmd/qcom,mdss-dsi-display-timings/timing@4: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qsync_wqhd_cmd/qcom,mdss-dsi-display-timings/timing@5: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_qsync_wqhd_video/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sharp_1080p_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_nt35597_truly_wqxga_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_nt35597_wqxga_video_truly/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_nt35695b_truly_fhd_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_144hz_cphy_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_144hz_cphy_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_144hz_cphy_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_144hz_cphy_cmd/qcom,mdss-dsi-display-timings/timing@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_visionox_r66451_fhd_plus_video/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_visionox_r66451_fhd_plus_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_visionox_r66451_fhd_plus_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_visionox_r66451_fhd_plus_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_144hz_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_cphy_144hz_vid/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_120hz_cphy_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_120hz_cphy_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_120hz_cphy_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_visionox_r66451_fhd_plus_sync_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_visionox_r66451_fhd_plus_sync_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_90hz_cphy_nodsc_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_ext_bridge_1080p/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@4: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@5: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@6: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@7: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@8: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@9: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@10: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@11: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@12: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@13: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@14: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@15: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@16: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@17: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_cmd/qcom,mdss-dsi-display-timings/timing@18: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_video/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@4: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@5: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@6: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@7: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@8: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@9: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@10: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_dsc_10b_cmd/qcom,mdss-dsi-display-timings/timing@11: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_cmd/qcom,mdss-dsi-display-timings/timing@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_cmd/qcom,mdss-dsi-display-timings/timing@4: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_cmd/qcom,mdss-dsi-display-timings/timing@5: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_cmd/qcom,mdss-dsi-display-timings/timing@6: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_video/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@4: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@5: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@6: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@7: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@8: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@9: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@10: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@11: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@12: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@13: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@14: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@15: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@16: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_dual_sim_dsc_375_cmd/qcom,mdss-dsi-display-timings/timing@17: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_sim_sec_hd_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_cmd_sim_panel_au/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_nt35597_truly_sl_wqxga_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_r66451_fhd_plus_90hz_cphy_nodsc_video/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_nt35695b_truly_fhd_sl_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_cmd/qcom,mdss-dsi-display-timings/timing@3: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_vid/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_120hz_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_120hz_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_120hz_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_fhd_plus_120hz_vid/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_qsync_fhd_plus_144hz_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_vtdr6130_qsync_fhd_plus_144hz_video/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_n11u_42_02_0a_dsc_cmd/qcom,mdss-dsi-display-timings/timing@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_n11u_42_02_0a_dsc_cmd/qcom,mdss-dsi-display-timings/timing@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_n11u_42_02_0a_dsc_cmd/qcom,mdss-dsi-display-timings/timing@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/dsi_pll_codes: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/spf_core_platform/lpass-cdc/va-macro@6D44000/va_swr_master/wcd939x-tx-slave: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/spf_core_platform/lpass-cdc/rx-macro@6AC0000/rx_swr_master/wcd939x-rx-slave: node has a reg or ranges property, but no unit name
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,hw-fence/hw_fence@0: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,hw-fence/hw_fence@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,wb-display@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/qcom,wb-display@2: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/display_gpio_regulator@1: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/msm_cdc_pinctrl@32: node has a unit name, but no reg or ranges property
+<stdout>: Warning (unit_address_vs_reg): /soc/msm_cdc_pinctrl@53: node has a unit name, but no reg or ranges property
+<stdout>: Warning (pci_bridge): /soc/qcom,pcie@1c00000: node name is not "pci" or "pcie"
+<stdout>: Warning (pci_bridge): /soc/qcom,pcie@1c08000: node name is not "pci" or "pcie"
+<stdout>: Warning (unit_address_format): Failed prerequisite 'pci_bridge'
+<stdout>: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+<stdout>: Warning (pci_device_reg): Failed prerequisite 'pci_bridge'
+<stdout>: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+<stdout>: Warning (pci_device_bus_num): Failed prerequisite 'pci_bridge'
+<stdout>: Warning (simple_bus_reg): Failed prerequisite 'reg_format'
+<stdout>: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+<stdout>: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-spss@1880000/glink-edge: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-spss@1880000/glink-edge: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/sdam@b600/usb-mode@50: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/qcom,spmi@c42d000/qcom,pmk8550@0/sdam@b600/usb-mode@50: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/spf_core: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/spf_core: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/audio-pkt: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/audio-pkt: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/q6prm: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/q6prm: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@0: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@0: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@1: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@1: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@2: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@2: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@3: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@3: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@4: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@4: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@5: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@5: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@6: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@6: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@7: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/funnel@10c3c000/out-ports/port@7: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/spf_core_platform/lpi_pinctrl@6E80000: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/spf_core_platform/lpi_pinctrl@6E80000: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@0: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@0: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@1: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@1: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@2: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@2: Relying on default #size-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@3: Relying on default #address-cells value
+<stdout>: Warning (avoid_default_addr_size): /soc/dsi_panel_pwr_supply_N11u/qcom,panel-supply-entry@3: Relying on default #size-cells value
+<stdout>: Warning (avoid_unnecessary_addr_size): Failed prerequisite 'avoid_default_addr_size'
+<stdout>: Warning (unique_unit_address): Failed prerequisite 'avoid_default_addr_size'
+<stdout>: Warning (gpios_property): /soc/qcom,pcie@1c00000: Missing property '#gpio-cells' in node /soc/thermal-zones/cpu-2-0-0/trips/cpu2-emerg0-1-cfg or bad phandle (referred from qcom,pcie-clkreq-gpio[0])
+<stdout>: Warning (gpios_property): /soc/spf_core_platform/lpass-cdc/va-macro@6D44000: Missing property '#gpio-cells' in node /soc/interrupt-controller@17100000 or bad phandle (referred from qcom,is-used-swr-gpio[0])
+<stdout>: Warning (graph_port): /soc/funnel@10940000/in-ports/port@4: graph node unit address error, expected "3"
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/in-ports/port@1: graph node unit address error, expected "2"
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/in-ports/port@2: graph node unit address error, expected "3"
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/in-ports/port@3: graph node unit address error, expected "4"
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/in-ports/port@4: graph node unit address error, expected "5"
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@0: graph node '#address-cells' is -1, must be 1
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@0: graph node '#size-cells' is -1, must be 0
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@1: graph node '#address-cells' is -1, must be 1
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@1: graph node '#size-cells' is -1, must be 0
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@2: graph node '#address-cells' is -1, must be 1
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@2: graph node '#size-cells' is -1, must be 0
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@3: graph node '#address-cells' is -1, must be 1
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@3: graph node '#size-cells' is -1, must be 0
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@4: graph node '#address-cells' is -1, must be 1
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@4: graph node '#size-cells' is -1, must be 0
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@5: graph node '#address-cells' is -1, must be 1
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@5: graph node '#size-cells' is -1, must be 0
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@6: graph node '#address-cells' is -1, must be 1
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@6: graph node '#size-cells' is -1, must be 0
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@7: graph node '#address-cells' is -1, must be 1
+<stdout>: Warning (graph_port): /soc/funnel@10c3c000/out-ports/port@7: graph node '#size-cells' is -1, must be 0
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@11: graph node unit address error, expected "b"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@13: graph node unit address error, expected "d"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@14: graph node unit address error, expected "e"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@15: graph node unit address error, expected "f"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@16: graph node unit address error, expected "10"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@19: graph node unit address error, expected "13"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@21: graph node unit address error, expected "15"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@22: graph node unit address error, expected "16"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@23: graph node unit address error, expected "17"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@24: graph node unit address error, expected "18"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@26: graph node unit address error, expected "1a"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@29: graph node unit address error, expected "1d"
+<stdout>: Warning (graph_port): /soc/tpda@10c2c000/in-ports/port@30: graph node unit address error, expected "1e"
